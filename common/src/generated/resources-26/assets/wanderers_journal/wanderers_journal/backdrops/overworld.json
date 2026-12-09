@@ -1,0 +1,11 @@
+{
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/backdrop/overworld/waves_1.png",
+    "wanderers_journal:textures/gui/journal/backdrop/overworld/waves_2.png",
+    "wanderers_journal:textures/gui/journal/backdrop/overworld/haze_1.png",
+    "wanderers_journal:textures/gui/journal/backdrop/overworld/haze_2.png"
+  ]
+}

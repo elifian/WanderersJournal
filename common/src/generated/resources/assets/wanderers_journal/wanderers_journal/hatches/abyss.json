@@ -1,0 +1,8 @@
+{
+  "dimensions": [
+    "create_abyss:abyss"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/abyss/bubbles.png"
+  ]
+}

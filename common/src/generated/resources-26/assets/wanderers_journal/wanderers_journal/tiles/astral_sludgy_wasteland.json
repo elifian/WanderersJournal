@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sludgy_wasteland/astral_sludgy_wasteland.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sludgy_wasteland/astral_sludgy_wasteland2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sludgy_wasteland/astral_sludgy_wasteland3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sludgy_wasteland/astral_sludgy_wasteland4.png"
+    }
+  ]
+}

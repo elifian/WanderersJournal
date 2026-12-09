@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "dev.elifian.journal.common.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "CameraMixin",
+    "ClientLevelDataAccessor",
+    "CreativeModeTabMixin",
+    "FontAccessor",
+    "GameRendererAccessor",
+    "GameRendererMixin",
+    "GuiGraphicsExtractorMixin",
+    "GuiMixin",
+    "GuiRendererAccessor",
+    "GuiRendererMixin",
+    "ItemFrameRenderStateMixin",
+    "ItemFrameRendererMixin",
+    "LocatorBarMixin",
+    "MinecraftMixin",
+    "MultiPlayerGameModeMixin",
+    "ToastComponentMixin",
+    "ToastInstanceAccessor"
+  ]
+}

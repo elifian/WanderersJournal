@@ -1,0 +1,22 @@
+{
+  "groups": [
+    "wanderers_journal:sift"
+  ],
+  "stitch": {
+    "#wanderers_journal:sift": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/overgrown_clearing/sift_overgrown_clearing.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/overgrown_clearing/sift_overgrown_clearing2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/overgrown_clearing/sift_overgrown_clearing3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/overgrown_clearing/sift_overgrown_clearing4.png"
+    }
+  ]
+}

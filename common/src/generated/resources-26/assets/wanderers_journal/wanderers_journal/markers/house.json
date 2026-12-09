@@ -1,0 +1,5 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/house.png",
+  "name": "marker.wanderers_journal.type.house",
+  "order": 1
+}

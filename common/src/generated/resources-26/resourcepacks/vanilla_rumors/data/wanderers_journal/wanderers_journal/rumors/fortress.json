@@ -1,0 +1,18 @@
+{
+  "dimension": "minecraft:the_nether",
+  "expires": 20,
+  "label": "rumor.wanderers_journal.fortress",
+  "max_distance": 2048,
+  "min_distance": 64,
+  "source": "rumor.wanderers_journal.fortress.source",
+  "target": {
+    "type": "structure",
+    "id": "minecraft:fortress"
+  },
+  "triggers": [
+    {
+      "type": "advancement",
+      "id": "minecraft:story/enter_the_nether"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_abyss": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/eldritch/beyond_eldritch.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/eldritch/beyond_eldritch2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/eldritch/beyond_eldritch3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/eldritch/beyond_eldritch4.png"
+    }
+  ]
+}

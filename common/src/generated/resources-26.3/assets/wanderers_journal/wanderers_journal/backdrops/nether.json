@@ -1,0 +1,10 @@
+{
+  "dimensions": [
+    "minecraft:the_nether"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/backdrop/nether/clouds_1.png",
+    "wanderers_journal:textures/gui/journal/backdrop/nether/clouds_2.png",
+    "wanderers_journal:textures/gui/journal/backdrop/nether/embers.png"
+  ]
+}

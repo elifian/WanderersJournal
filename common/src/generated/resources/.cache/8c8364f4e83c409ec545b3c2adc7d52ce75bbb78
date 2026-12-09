@@ -1,0 +1,19 @@
+// 1.21.1	2026-11-24T22:27:56.989452578	Tags for minecraft:item mod id vanilla
+0dcabaaddf767c906b19b29f0831402745543895 data/wanderers_journal/tags/item/ink/black.json
+3758f70a3446b0563b4fa223b1a00e63a4f856de data/wanderers_journal/tags/item/ink/blue.json
+666d3876c6d1d2b85dc444a55bf8525d0fb419a8 data/wanderers_journal/tags/item/ink/brown.json
+e5f46c47c7d721de00d88f365f590d4f94702e1c data/wanderers_journal/tags/item/ink/cyan.json
+bffd134b3b235026d1732cc147cb51781c5795ea data/wanderers_journal/tags/item/ink/gray.json
+39b4136b565749fe51d97f7828bc79586e88d5ec data/wanderers_journal/tags/item/ink/green.json
+004fc5050691b0a4ed35bf37399d40596ca1f44f data/wanderers_journal/tags/item/ink/light_blue.json
+2d7fbb8765525321bf78b11a58f151791979857f data/wanderers_journal/tags/item/ink/light_gray.json
+35134c0211529d4ea93f074409c45b7cc127f6f8 data/wanderers_journal/tags/item/ink/lime.json
+88cac740ef163258089ba0f34da27c19b73eefa5 data/wanderers_journal/tags/item/ink/magenta.json
+54a7a5ce978b590cd77b7031a6821c0aa32569ec data/wanderers_journal/tags/item/ink/orange.json
+87d2d2cbf87baec66140c8724d8ef35289881a06 data/wanderers_journal/tags/item/ink/pink.json
+5cd77dac8f1f35cb7a222705a2ad9da56d8d3604 data/wanderers_journal/tags/item/ink/prismatic.json
+54b33054f7a788e21194b428dc8aac73bdf14efb data/wanderers_journal/tags/item/ink/purple.json
+97391f95a95fb25adb257252bd3fb45032d5b506 data/wanderers_journal/tags/item/ink/red.json
+07f177408feea445fa2babe8c357cf587788c94a data/wanderers_journal/tags/item/ink/white.json
+21b28bbcb6efb664463d29e5ad2c821633ea4752 data/wanderers_journal/tags/item/ink/yellow.json
+0389e0a2b30a501b5229643fd0faa175d4922bc4 data/wanderers_journal/tags/item/journal_compasses.json

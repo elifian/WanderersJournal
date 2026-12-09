@@ -1,0 +1,19 @@
+{
+  "flows_into": [
+    "#wanderers_journal:water"
+  ],
+  "groups": [
+    "wanderers_journal:water"
+  ],
+  "stitch": {
+    "#wanderers_journal:water": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/water/ow_deep_warm_ocean.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/water/ow_deep_warm_ocean2.png"
+    }
+  ]
+}

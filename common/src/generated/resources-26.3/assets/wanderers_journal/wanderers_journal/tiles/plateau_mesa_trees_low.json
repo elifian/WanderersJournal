@@ -1,0 +1,16 @@
+{
+  "stitch": {
+    "wanderers_journal:plateau_mesa_low": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_mesa_low.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_mesa_low2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_trees_low.png"
+    }
+  ]
+}

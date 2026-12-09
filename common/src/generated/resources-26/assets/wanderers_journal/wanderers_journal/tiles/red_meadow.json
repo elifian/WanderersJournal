@@ -1,0 +1,19 @@
+{
+  "flows_into": [
+    "#wanderers_journal:water"
+  ],
+  "groups": [
+    "wanderers_journal:water"
+  ],
+  "stitch": {
+    "#wanderers_journal:coast": "both",
+    "#wanderers_journal:water": "both",
+    "wanderers_journal:swamp": "both",
+    "wanderers_journal:swamp_water": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/red_meadow.png"
+    }
+  ]
+}

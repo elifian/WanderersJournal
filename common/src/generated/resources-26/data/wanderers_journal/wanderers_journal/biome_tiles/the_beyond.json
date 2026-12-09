@@ -1,0 +1,44 @@
+[
+  {
+    "biomes": [
+      "the_beyond:attracta_expanse"
+    ],
+    "tile": "wanderers_journal:beyond_attracta_expanse"
+  },
+  {
+    "biomes": [
+      "the_beyond:chestral_hollows"
+    ],
+    "tile": "wanderers_journal:beyond_chestral_hollows"
+  },
+  {
+    "biomes": [
+      "the_beyond:fumarole_uplands"
+    ],
+    "tile": "wanderers_journal:beyond_fumarole_uplands"
+  },
+  {
+    "biomes": [
+      "the_beyond:lustrous_echoes"
+    ],
+    "tile": "wanderers_journal:beyond_lustrous_echoes"
+  },
+  {
+    "biomes": [
+      "the_beyond:peer_lands"
+    ],
+    "tile": "wanderers_journal:beyond_peer_lands"
+  },
+  {
+    "biomes": [
+      "the_beyond:the_paths"
+    ],
+    "tile": "wanderers_journal:beyond_the_paths"
+  },
+  {
+    "biomes": [
+      "the_beyond:true_void"
+    ],
+    "tile": "wanderers_journal:end_void"
+  }
+]

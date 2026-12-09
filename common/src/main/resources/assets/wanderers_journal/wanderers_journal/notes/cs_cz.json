@@ -1,0 +1,609 @@
+{
+  "biomes": [
+    {
+      "match": [
+        "minecraft:mushroom_fields"
+      ],
+      "notes": [
+        "obří houby",
+        "červené krávy?",
+        "žádné příšery",
+        "půda pruží",
+        "šedá tráva",
+        "tady se dá spát",
+        "divný ostrov",
+        "voní hlínou",
+        "polévka na dny",
+        "výtrusy",
+        "žádné stromy",
+        "vůně vlhké hlíny"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:cherry_grove"
+      ],
+      "notes": [
+        "růžové okvětí",
+        "třešně v květu",
+        "vše kvete",
+        "tiše a růžově",
+        "okvětí ve vlasech",
+        "bzučí včely",
+        "jako ve snu",
+        "růžově po hřeben",
+        "měkká půda",
+        "krásné místo",
+        "sladký vzduch",
+        "okvětní lístky ve vlasech"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_ocean"
+      ],
+      "notes": [
+        "širé moře",
+        "země v nedohlednu",
+        "chce to loďku",
+        "vlny celý den",
+        "slaný vítr",
+        "hluboko a temno",
+        "ostrov?",
+        "utopenci dole",
+        "ryby skáčou",
+        "chrám na dně?",
+        "vrak?",
+        "moře bez konce"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_beach"
+      ],
+      "notes": [
+        "písek a mušle",
+        "dá se přistát",
+        "přichází příliv",
+        "želví hnízda",
+        "naplavené dřevo",
+        "mokré boty",
+        "stopy smyté",
+        "klidná zátoka",
+        "zakopaná truhla?",
+        "sůl na všem",
+        "odliv k večeru",
+        "mušle v písku"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_river"
+      ],
+      "notes": [
+        "brod výš?",
+        "silný proud",
+        "sladká voda",
+        "jít po proudu",
+        "nedá se přebrodit",
+        "rákosí",
+        "jsou tu ryby",
+        "studená voda",
+        "ohyb na východ",
+        "jíl na břehu",
+        "cukrová třtina",
+        "silný proud?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "notes": [
+        "bláto po kolena",
+        "komáři",
+        "chýše čarodějnice?",
+        "slizy v noci",
+        "špatná voda",
+        "všude žáby",
+        "všude kořeny",
+        "páchne hnilobou",
+        "mokrá půda",
+        "lekníny",
+        "vše v liánách",
+        "husté mangrovy"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:desert"
+      ],
+      "notes": [
+        "žádný stín",
+        "voda došla",
+        "písek v botách",
+        "pyramida?",
+        "kaktusy, pozor",
+        "ve dne výheň",
+        "suchá studna",
+        "vysušenci?",
+        "kosti v písku",
+        "fata morgána?",
+        "duny putují",
+        "domy z pískovce"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_badlands"
+      ],
+      "notes": [
+        "rudá zem",
+        "pruhované útesy",
+        "zlato v kopcích?",
+        "starý důl",
+        "vyprahlé",
+        "rezavé koleje",
+        "barevný jíl",
+        "kaňony",
+        "suché keře",
+        "ani stéblo trávy",
+        "pavouci v šachtách",
+        "rudý jíl"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_jungle"
+      ],
+      "notes": [
+        "moc zeleně",
+        "liány bez konce",
+        "křičí papoušci",
+        "kakaové boby",
+        "chrám?",
+        "ztratil jsem slunce",
+        "horko a vlhko",
+        "chce to mačetu",
+        "divoké melouny",
+        "oceloti?",
+        "obří stromy",
+        "bambus, pandy?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks"
+      ],
+      "notes": [
+        "oslepen sněhem",
+        "vzít kožešiny",
+        "ledové bodce",
+        "vše zamrzlé",
+        "lední medvědi",
+        "tuláci?",
+        "zkřehlé prsty",
+        "bílo až k obzoru",
+        "jinovatka v poledne",
+        "iglú?",
+        "hluboké závěje",
+        "bez ohně nespat"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_taiga"
+      ],
+      "notes": [
+        "tmavé borovice",
+        "lišky",
+        "sladké bobule",
+        "v noci vytí",
+        "mech a kámen",
+        "voní pryskyřicí",
+        "houby",
+        "srub?",
+        "jehličí pod nohama",
+        "velké kapradí",
+        "vysoké smrky",
+        "vůně pryskyřice"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_mountain"
+      ],
+      "notes": [
+        "řídký vzduch",
+        "kozy na skalách",
+        "hranice sněhu",
+        "prudké stoupání",
+        "padající kamení",
+        "výhled z vrcholu",
+        "smaragdy?",
+        "led na stezce",
+        "není přechod",
+        "sedlo?",
+        "mraky pod námi",
+        "horská louka"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_savanna"
+      ],
+      "notes": [
+        "plocho a zlatě",
+        "stín akácií",
+        "divocí koně",
+        "lamy?",
+        "suchá tráva",
+        "daleký výhled",
+        "bouřky na západě",
+        "náhorní plošina",
+        "teplý prach",
+        "vesnice z akácie?",
+        "slunce celý den",
+        "zlatá tráva"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:dark_forest"
+      ],
+      "notes": [
+        "i ve dne tma",
+        "houby jak stromy",
+        "koruny se dotýkají",
+        "nebe nevidět",
+        "sídlo, prý",
+        "větve jak ruce",
+        "žádní ptáci",
+        "vzít hodně loučí",
+        "stín se hýbe",
+        "zápach plísně",
+        "světlo sem nejde",
+        "stezku pohltil les"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_forest"
+      ],
+      "notes": [
+        "bílé břízy",
+        "temné koruny",
+        "klopýtám o kořeny",
+        "dobré dřevo",
+        "dub a bříza",
+        "sídlo?",
+        "všude květiny",
+        "zabloudil v lese",
+        "padají jablka",
+        "hustý stín",
+        "mýtina",
+        "houby jak domy"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow"
+      ],
+      "notes": [
+        "otevřená pláň",
+        "snadná chůze",
+        "pasou se krávy",
+        "slunečnice na východ",
+        "vesnice blízko?",
+        "divoká pšenice",
+        "koně",
+        "vítr v trávě",
+        "rovina k obzoru",
+        "dobré na statek",
+        "včely v květech",
+        "věčný vítr"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:crimson_forest"
+      ],
+      "notes": [
+        "rudý les",
+        "hoglini blízko",
+        "létají výtrusy",
+        "karmínové liány",
+        "teplo a rudo",
+        "plačící liány",
+        "piglini loví",
+        "bradavice místo listí",
+        "krvavé světlo",
+        "špatně vidět",
+        "rudý mech",
+        "žár na tváři"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:warped_forest"
+      ],
+      "notes": [
+        "modrý les",
+        "tady endermani",
+        "divně klidno",
+        "pokřivené houby",
+        "tyrkysová záře",
+        "žádní hoglini",
+        "kroucené liány",
+        "divné ticho",
+        "houbová světla",
+        "vypadá to chladně",
+        "tady nikdo neloví",
+        "modrá, co není nebe"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:soul_sand_valley"
+      ],
+      "notes": [
+        "jde se ztěžka",
+        "modrý oheň",
+        "obří kosti",
+        "kostlivci",
+        "duše sténají",
+        "písek drží nohy",
+        "fosilie",
+        "ghasti blízko",
+        "vítr skučí",
+        "šedý prach",
+        "nezůstávat",
+        "písek šeptá"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:basalt_deltas"
+      ],
+      "notes": [
+        "černé sloupy",
+        "magmové kostky",
+        "padá popel",
+        "ostré skály",
+        "šplhej, nebo hoř",
+        "šedo a ponuro",
+        "čedičové schody",
+        "louže lávy",
+        "není průchod",
+        "hustý dým",
+        "vymknutý kotník",
+        "sloupy pod nohama"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:nether_wastes"
+      ],
+      "notes": [
+        "země popela",
+        "suché horko",
+        "rudý kámen",
+        "láva v dálce",
+        "kouř bez ohně",
+        "popraskaná zem",
+        "piglini v dálce",
+        "ghasti kvílí",
+        "kaluže ohně",
+        "popel na jazyku",
+        "magma pod botou",
+        "kosti na zemi?"
+      ]
+    }
+  ],
+  "dimensions": {
+    "minecraft:the_end": [
+      "pod tím nic",
+      "ticho",
+      "prázdnota",
+      "vysoké postavy",
+      "pozor na okraj",
+      "fialové světlo",
+      "žádná zem",
+      "oči ve tmě",
+      "tady jsem nebyl",
+      "daleko",
+      "bez návratu?",
+      "ostrovy plují?",
+      "bledý kámen",
+      "ani vánek",
+      "nedívat se na ně",
+      "věže v dálce",
+      "kameny ve vzduchu",
+      "perly nedoletí",
+      "málem jsem spadl",
+      "ani den, ani noc",
+      "nebe draka",
+      "vzít bloky",
+      "jako bych se vznášel",
+      "konec mapy",
+      "zima a klid",
+      "černá křídla",
+      "chorusový les",
+      "věže města",
+      "kotvící loď?",
+      "shulkeři?",
+      "purpurové věže",
+      "křídla na lodi?",
+      "brána domů?",
+      "drak mrtvý?",
+      "matný kámen Endu",
+      "kyselé plody",
+      "ostrovů bez počtu"
+    ],
+    "minecraft:the_nether": [
+      "příliš horko",
+      "popel",
+      "páchne sírou",
+      "žádná voda",
+      "láva?",
+      "slyšet ghasty",
+      "rudý opar",
+      "nezdržovat se",
+      "všude oheň",
+      "tady jsem nebyl",
+      "obejít",
+      "země hučí",
+      "boty se kouří",
+      "žádné nebe",
+      "ze stropu kape oheň",
+      "piglini chtějí zlato",
+      "žádné mosty",
+      "nahoře světlit",
+      "hradba pevnosti?",
+      "něco křičí",
+      "žhavý vítr",
+      "zlato nesundávat",
+      "dole moře lávy",
+      "oči slzí",
+      "černé kostry",
+      "spát nejde"
+    ]
+  },
+  "near": {
+    "death": [
+      "tady jsem zemřel",
+      "moje věci?",
+      "zlé vzpomínky",
+      "nikdy více",
+      "sotva jsem se vrátil",
+      "ztratil jsem vak",
+      "nečisté místo",
+      "tady jsem padl",
+      "hrob poblíž",
+      "jít ozbrojen",
+      "příliš spěchu",
+      "nejdřív se pomodlit"
+    ],
+    "rumor": [
+      "prý tu je zlato",
+      "pověst mě sem vedla",
+      "jen pověsti",
+      "zeptat se kupce",
+      "stojí za pohled",
+      "slyšel v hospodě",
+      "tak se říká",
+      "kdo ví",
+      "námořnická historka",
+      "najít to místo",
+      "opilec přísahal",
+      "prohledat kruh"
+    ],
+    "structure": [
+      "vpředu zdi",
+      "někdo to postavil",
+      "vidět střechy",
+      "kamenné zdivo",
+      "lidské dílo",
+      "věže, možná?",
+      "vede tam cesta",
+      "kdo tu bydlí?",
+      "kladené kameny",
+      "staré kameny",
+      "světlo uvnitř?",
+      "dveře zamčené?"
+    ]
+  },
+  "notes": [
+    "tady jsem nebyl",
+    "voda?",
+    "hlučno",
+    "nezmapováno",
+    "nic k vidění",
+    "vítr od západu",
+    "kouř na severu",
+    "staré stopy",
+    "obejít",
+    "příliš ticho",
+    "žádné stezky",
+    "ztratil jsem stopu",
+    "noci studené",
+    "strmé?",
+    "bažina?",
+    "vesnice, možná",
+    "slyšel zvony",
+    "špatná půda",
+    "mlha",
+    "někdo tu tábořil",
+    "zkontrolovat později",
+    "kdysi cesta",
+    "sucho",
+    "vlci?",
+    "daleko",
+    "celý den déšť",
+    "žádný most",
+    "na žádné mapě",
+    "vrátit se",
+    "dál moře?",
+    "ruiny, říkal kupec",
+    "kroužící ptáci",
+    "tady nic není",
+    "zeptat se místních",
+    "dva dny cesty?",
+    "tady mapa končí",
+    "bílé místo",
+    "dobrá voda na východě",
+    "dlouhá oklika",
+    "bouřka k večeru",
+    "našel jsem minci",
+    "vzít provaz",
+    "ovčí stopy",
+    "žádné dříví",
+    "lucerna v dálce",
+    "ozvěna",
+    "divné kameny",
+    "kopce, možná?",
+    "kdo tu rozdělal oheň?",
+    "stopy, ne moje",
+    "pochodeň zhasla",
+    "kompas se točí?",
+    "jako by šuměla řeka",
+    "nízké mraky",
+    "došel chleba",
+    "zkratka? ne",
+    "stará studna",
+    "jít podél potoka",
+    "nestojí to za to",
+    "jeskyně?",
+    "spousta včel",
+    "pozor, sráz",
+    "rostou tu byliny",
+    "les řídne",
+    "špatně jsem spal",
+    "voní deštěm",
+    "někdo se díval",
+    "vše rozmyté",
+    "po hřebeni?",
+    "počítat kroky",
+    "dochází inkoust",
+    "pěšky ne",
+    "světla v noci",
+    "dobré pastviny",
+    "snad zítra",
+    "slyšel jsem roh",
+    "cesta se dělí",
+    "podle hvězd",
+    "štěkot psů?",
+    "jen z doslechu",
+    "vrátit se na jaře",
+    "bez spěchu"
+  ]
+}

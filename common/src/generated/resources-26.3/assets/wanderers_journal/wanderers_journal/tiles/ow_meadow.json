@@ -1,0 +1,13 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/ow_meadow.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/ow_meadow2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/ow_meadow3.png"
+    }
+  ]
+}

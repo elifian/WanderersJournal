@@ -1,0 +1,19 @@
+{
+  "groups": [
+    "wanderers_journal:nether_land"
+  ],
+  "stitch": {
+    "#wanderers_journal:nether_land": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/hive/nether_hive.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/hive/nether_hive2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/hive/nether_hive3.png"
+    }
+  ]
+}

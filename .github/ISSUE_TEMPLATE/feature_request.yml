@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest something for the journal.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What should the journal do, and in what situation would you use it?
+    validations:
+      required: true

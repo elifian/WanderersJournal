@@ -1,0 +1,602 @@
+{
+  "biomes": [
+    {
+      "match": [
+        "minecraft:mushroom_fields"
+      ],
+      "notes": [
+        "enorme paddenstoelen",
+        "rode koeien?",
+        "geen monsters",
+        "veerkrachtige grond",
+        "grijs gras",
+        "veilig slapen",
+        "rare eilanden",
+        "ruikt naar aarde",
+        "soep voor dagen",
+        "sporen",
+        "geen bomen",
+        "mycelium overal"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:cherry_grove"
+      ],
+      "notes": [
+        "roze bloesem",
+        "kersenbomen",
+        "alles bloeit",
+        "stil en roze",
+        "bloesem in het haar",
+        "bijen zoemen",
+        "als in een droom",
+        "roze tot de kam",
+        "zachte grond",
+        "mooie plek",
+        "zoete lucht",
+        "bloesemregen"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_ocean"
+      ],
+      "notes": [
+        "open water",
+        "geen land te zien",
+        "een boot nodig",
+        "golven zonder einde",
+        "zilte wind",
+        "diep en donker",
+        "een eiland?",
+        "verdronkenen beneden",
+        "vissen springen",
+        "een tempel beneden?",
+        "een wrak?",
+        "de zee houdt nooit op"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_beach"
+      ],
+      "notes": [
+        "zand en schelpen",
+        "goede aanlegplek",
+        "het tij komt",
+        "schildpadnesten",
+        "drijfhout",
+        "natte laarzen",
+        "sporen uitgewist",
+        "rustige baai",
+        "een begraven kist?",
+        "zout op alles",
+        "eb tegen de avond",
+        "meeuwen"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_river"
+      ],
+      "notes": [
+        "oversteek stroomopwaarts?",
+        "sterke stroming",
+        "vers water",
+        "stroomafwaarts volgen",
+        "niet door te waden",
+        "riet",
+        "hier zit vis",
+        "koud water",
+        "bocht naar het oosten",
+        "klei aan de oever",
+        "suikerriet",
+        "kiezels op de bodem"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "notes": [
+        "modder tot de knieën",
+        "muggen",
+        "heksenhut?",
+        "slijm 's nachts",
+        "slecht water",
+        "overal kikkers",
+        "overal wortels",
+        "ruikt bedorven",
+        "natte grond",
+        "waterlelies",
+        "alles vol ranken",
+        "mangroven, dicht"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:desert"
+      ],
+      "notes": [
+        "geen schaduw",
+        "water op",
+        "zand in de laarzen",
+        "een piramide?",
+        "cactussen, pas op",
+        "overdag zinderend heet",
+        "droge put",
+        "woestijnzombies?",
+        "botten in het zand",
+        "een luchtspiegeling?",
+        "duinen schuiven",
+        "huizen van zandsteen"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_badlands"
+      ],
+      "notes": [
+        "rode aarde",
+        "gestreepte kliffen",
+        "goud in de heuvels?",
+        "een oude mijn",
+        "kurkdroog",
+        "roestige rails",
+        "klei in alle kleuren",
+        "kloven",
+        "dode struiken",
+        "geen sprietje gras",
+        "spinnen in schachten",
+        "rode rotsbanden"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_jungle"
+      ],
+      "notes": [
+        "te groen",
+        "eindeloze ranken",
+        "papegaaien krijsen",
+        "cacaobonen",
+        "een tempel?",
+        "zon kwijt",
+        "heet en vochtig",
+        "kapmes nodig",
+        "wilde meloenen",
+        "ocelots?",
+        "reusachtige bomen",
+        "bamboe, panda's?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks"
+      ],
+      "notes": [
+        "sneeuwblind",
+        "bont meenemen",
+        "ijsstekels",
+        "alles bevroren",
+        "ijsberen",
+        "ijszwervers?",
+        "gevoelloze vingers",
+        "mijlen wit",
+        "vorst op de middag",
+        "een iglo?",
+        "diepe sneeuwduinen",
+        "zonder vuur geen slaap"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_taiga"
+      ],
+      "notes": [
+        "donkere dennen",
+        "vossen",
+        "zoete bessen",
+        "gehuil 's nachts",
+        "mos en steen",
+        "ruikt naar hars",
+        "paddenstoelen",
+        "een hut?",
+        "naalden op de grond",
+        "grote varens",
+        "hoge sparren",
+        "sneeuw tussen de takken"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_mountain"
+      ],
+      "notes": [
+        "ijle lucht",
+        "geiten op de rots",
+        "sneeuwgrens",
+        "steile klim",
+        "vallende stenen",
+        "uitzicht van de top",
+        "smaragden?",
+        "ijs op het pad",
+        "geen weg over",
+        "een pas?",
+        "wolken onder me",
+        "hoge weide"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_savanna"
+      ],
+      "notes": [
+        "plat en goudgeel",
+        "acaciaschaduw",
+        "wilde paarden",
+        "lama's?",
+        "droog gras",
+        "ver zicht",
+        "onweer in het westen",
+        "een plateau",
+        "warm stof",
+        "acaciadorp?",
+        "zon de hele dag",
+        "gras tot mijn middel"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:dark_forest"
+      ],
+      "notes": [
+        "nauwelijks licht",
+        "reuzenpaddenstoelen",
+        "eiken als muren",
+        "dag als nacht",
+        "een landhuis?",
+        "fakkels nodig",
+        "monsters overdag",
+        "verstrengelde takken",
+        "niet doorheen te komen",
+        "gefluister?",
+        "uilen?",
+        "paddenstoelen, geen gras"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_forest"
+      ],
+      "notes": [
+        "witte berken",
+        "donker bladerdak",
+        "vaak struikelen",
+        "goed timmerhout",
+        "eik en berk",
+        "een villa in het bos?",
+        "overal bloemen",
+        "verdwaald tussen bomen",
+        "appels vallen",
+        "diepe schaduw",
+        "een open plek",
+        "paddenstoelen als huizen"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow"
+      ],
+      "notes": [
+        "open gras",
+        "makkelijk lopen",
+        "koeien grazen",
+        "zonnebloemen in het oosten",
+        "dorp in de buurt?",
+        "wilde tarwe",
+        "paarden",
+        "wind in het gras",
+        "vlak tot de horizon",
+        "goed voor een boerderij",
+        "bijen in bloemen",
+        "geen wegwijzer"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:crimson_forest"
+      ],
+      "notes": [
+        "rood bos",
+        "hoglins in de buurt",
+        "sporen vliegen",
+        "karmozijnen ranken",
+        "warm en rood",
+        "treurranken",
+        "piglins jagen",
+        "wrat in plaats van blad",
+        "bloedrood licht",
+        "slecht zicht",
+        "rood mos",
+        "zweet op het voorhoofd"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:warped_forest"
+      ],
+      "notes": [
+        "blauw bos",
+        "hier endermannen",
+        "vreemd rustig",
+        "verwrongen zwammen",
+        "turkoois gloeien",
+        "geen hoglins",
+        "kronkelende ranken",
+        "vreemde stilte",
+        "zwamlichten",
+        "voelt koud",
+        "hier jaagt niemand",
+        "blauwe sporen"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:soul_sand_valley"
+      ],
+      "notes": [
+        "zware tocht",
+        "blauw vuur",
+        "reuzenbotten",
+        "skeletten",
+        "zielen jammeren",
+        "zand houdt de voeten vast",
+        "fossielen",
+        "ghasts dichtbij",
+        "de wind kreunt",
+        "grijs stof",
+        "niet blijven",
+        "doodse stilte"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:basalt_deltas"
+      ],
+      "notes": [
+        "zwarte zuilen",
+        "magmakubussen",
+        "as valt neer",
+        "scherpe rotsen",
+        "klimmen of branden",
+        "grijs en somber",
+        "basalttrappen",
+        "lavaplassen",
+        "geen doorkomen",
+        "dichte rook",
+        "enkel verdraaid",
+        "heet onder de zolen"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:nether_wastes"
+      ],
+      "notes": [
+        "rode heuvels",
+        "alleen netherrack",
+        "lavavallen",
+        "ghasts boven het dal",
+        "stenen paden",
+        "vuur op steen",
+        "verloren portaal?",
+        "de hitte trilt",
+        "weinig paddenstoelen",
+        "zombiepiglins",
+        "droge grond",
+        "rook uit spleten"
+      ]
+    }
+  ],
+  "dimensions": {
+    "minecraft:the_end": [
+      "niets eronder",
+      "stilte",
+      "leegte",
+      "hoge gestalten",
+      "pas op de rand",
+      "paars licht",
+      "geen grond",
+      "ogen in het donker",
+      "nog nooit zo hoog",
+      "ver weg van alles",
+      "geen weg terug?",
+      "stenen hangen in de lucht",
+      "parels landen niet",
+      "bijna gevallen",
+      "geen dag, geen nacht",
+      "de lucht van de draak",
+      "blokken meenemen",
+      "bijna zwevend",
+      "einde van de kaart",
+      "koud en stil",
+      "zwarte vleugels",
+      "niet aankijken",
+      "torens in de verte",
+      "bleke steen",
+      "helemaal geen wind",
+      "drijven de eilanden?",
+      "koorbossen?",
+      "een schip aan de kade?",
+      "shulkers?",
+      "poort naar huis?"
+    ],
+    "minecraft:the_nether": [
+      "te heet",
+      "as",
+      "ruikt naar zwavel",
+      "geen water",
+      "lava?",
+      "ghasts gehoord",
+      "rode nevel",
+      "niet blijven hangen",
+      "overal vuur",
+      "nog nooit zo diep",
+      "er niet doorheen",
+      "de grond bromt",
+      "laarzen roken",
+      "helemaal geen lucht",
+      "vuur druipt van boven",
+      "piglins willen goud",
+      "geen bruggen",
+      "gloeisteen boven",
+      "een vestingmuur?",
+      "iets schreeuwt",
+      "hete wind",
+      "goud aanhouden",
+      "lavazee beneden",
+      "ogen branden",
+      "zwarte skeletten",
+      "geen slaap hier"
+    ]
+  },
+  "near": {
+    "death": [
+      "hier gestorven",
+      "mijn spullen?",
+      "slechte herinnering",
+      "nooit meer",
+      "nipt terug",
+      "rugzak kwijt",
+      "niet pluis",
+      "hier viel ik",
+      "een graf vlakbij",
+      "gewapend gaan",
+      "te haastig",
+      "eerst bidden"
+    ],
+    "rumor": [
+      "men zegt: goud",
+      "een sage bracht me hier",
+      "slechts een gerucht",
+      "de handelaar vragen",
+      "een blik waard",
+      "in de herberg gehoord",
+      "zo zegt men",
+      "wie weet",
+      "zeemansgaren",
+      "de plek vinden",
+      "een dronkaard zwoer erop",
+      "de kring afzoeken"
+    ],
+    "structure": [
+      "muren vooruit",
+      "iemand bouwde dit",
+      "daken gezien",
+      "metselwerk",
+      "met de hand gebouwd",
+      "torens, misschien",
+      "een pad erheen",
+      "wie woont hier?",
+      "gestapelde stenen",
+      "rook uit schoorstenen",
+      "licht binnen?",
+      "deuren op slot?"
+    ]
+  },
+  "notes": [
+    "hier nog niet geweest",
+    "water?",
+    "lawaaiig",
+    "niet in kaart",
+    "niets gezien",
+    "wind uit het westen",
+    "rook in het noorden",
+    "oude sporen",
+    "omheen gaan",
+    "te stil",
+    "geen paden",
+    "spoor kwijt",
+    "koud 's nachts",
+    "steil?",
+    "moeras?",
+    "een dorp, misschien",
+    "klokken gehoord",
+    "slechte bodem",
+    "mist",
+    "hier kampeerde iemand",
+    "later nakijken",
+    "ooit een weg",
+    "droog",
+    "wolven?",
+    "ver",
+    "de hele dag regen",
+    "geen brug",
+    "op geen enkele kaart",
+    "terugkeren",
+    "zee erachter?",
+    "ruïnes, zei een handelaar",
+    "cirkelende vogels",
+    "hier niets te vinden",
+    "vraag het de bewoners",
+    "twee dagen lopen?",
+    "kaart eindigt hier",
+    "leeg, helaas",
+    "goed water, oost",
+    "de lange omweg",
+    "onweer bij schemer",
+    "munt gevonden",
+    "touw meenemen",
+    "schapensporen",
+    "geen brandhout",
+    "lantaarn in de verte",
+    "echo's",
+    "vreemde stenen",
+    "heuvels, misschien",
+    "wie stak dat vuur aan?",
+    "voetsporen, niet de mijne",
+    "fakkel gedoofd",
+    "kompas draait?",
+    "klinkt als een rivier",
+    "lage wolken",
+    "laatste brood op",
+    "sluiproute? nee",
+    "oude put",
+    "de beek volgen",
+    "niet de moeite",
+    "een grot?",
+    "veel bijen",
+    "pas op, afgrond",
+    "hier groeien kruiden",
+    "bomen worden schaars",
+    "slecht geslapen",
+    "ruikt naar regen",
+    "iets keek mee",
+    "weggespoeld",
+    "probeer de kam",
+    "passen tellen",
+    "inkt raakt op",
+    "niet te voet",
+    "lichten 's nachts",
+    "goed weiland",
+    "misschien morgen",
+    "hoorn gehoord",
+    "het pad splitst",
+    "sterren als gids",
+    "blaffende honden?",
+    "alleen van horen zeggen",
+    "terug in de lente",
+    "rustig aan"
+  ]
+}

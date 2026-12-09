@@ -1,0 +1,27 @@
+{
+  "stitch": {
+    "wanderers_journal:mountains_all": "both",
+    "wanderers_journal:mountains_naked": "both",
+    "wanderers_journal:mountains_snow_caps": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/mountains.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/mountains2.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/mountains3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/mountains4.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/mountains5.png",
+      "weight": 2
+    }
+  ]
+}

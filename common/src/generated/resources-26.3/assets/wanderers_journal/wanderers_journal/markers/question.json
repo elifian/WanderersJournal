@@ -1,0 +1,5 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/question.png",
+  "name": "marker.wanderers_journal.type.question",
+  "order": 7
+}

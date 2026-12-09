@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/basalt_columns/basalt_columns1.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/basalt_columns/basalt_columns2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/basalt_columns/basalt_columns3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/basalt_columns_lava/basalt_columns_lava1.png"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/ow_windswept_forest.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/ow_windswept_forest2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/ow_windswept_forest3.png"
+    }
+  ]
+}

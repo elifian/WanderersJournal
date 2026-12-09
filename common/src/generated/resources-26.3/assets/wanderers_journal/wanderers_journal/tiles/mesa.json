@@ -1,0 +1,19 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/mesa.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/mesa2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/mesa3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/mesa4.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand_bushes.png"
+    }
+  ]
+}

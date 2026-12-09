@@ -1,0 +1,11 @@
+{
+  "dimensions": [
+    "astral_dimension:astral_dimension",
+    "astral_dimension:setback"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/backdrop/astral/constellation_1.png",
+    "wanderers_journal:textures/gui/journal/backdrop/astral/constellation_2.png",
+    "wanderers_journal:textures/gui/journal/backdrop/astral/constellation_3.png"
+  ]
+}

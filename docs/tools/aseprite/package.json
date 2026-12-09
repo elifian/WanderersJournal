@@ -1,0 +1,12 @@
+{
+  "name": "wj-autotile-preview",
+  "displayName": "Wanderer's Journal autotile preview",
+  "description": "Live preview of journal map tile sheets",
+  "version": "1.0.0",
+  "author": { "name": "Elifian" },
+  "contributes": {
+    "scripts": [
+      { "path": "./wj_autotile_plugin.lua" }
+    ]
+  }
+}

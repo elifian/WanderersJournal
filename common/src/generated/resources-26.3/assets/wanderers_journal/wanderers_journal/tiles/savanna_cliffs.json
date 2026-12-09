@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna_cliffs.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna_cliffs2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna_cliffs3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/cliffs.png"
+    }
+  ]
+}

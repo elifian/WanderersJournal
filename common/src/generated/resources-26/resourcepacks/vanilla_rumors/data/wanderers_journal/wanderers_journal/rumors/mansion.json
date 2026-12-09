@@ -1,0 +1,19 @@
+{
+  "expires": 20,
+  "label": "rumor.wanderers_journal.mansion",
+  "max_distance": 10240,
+  "min_distance": 1024,
+  "radius": 384,
+  "source": "rumor.wanderers_journal.mansion.source",
+  "target": {
+    "type": "structure",
+    "id": "minecraft:mansion"
+  },
+  "triggers": [
+    {
+      "type": "villager_trade",
+      "chance": 0.1,
+      "profession": "minecraft:cartographer"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "dimensions": [
+    "create_abyss:abyss"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/backdrop/abyss/bubbles.png",
+    "wanderers_journal:textures/gui/journal/backdrop/overworld/haze_2.png"
+  ]
+}

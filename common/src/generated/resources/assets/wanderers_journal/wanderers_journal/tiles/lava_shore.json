@@ -1,0 +1,16 @@
+{
+  "shore": {
+    "water": "wanderers_journal:lava"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/lava_shore/nether_lava_shore.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/lava_shore/nether_lava_shore2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/lava_shore/nether_lava_shore3.png"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/cave.png",
+  "name": "marker.wanderers_journal.type.cave",
+  "order": 2
+}

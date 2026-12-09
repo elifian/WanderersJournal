@@ -1,0 +1,10 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/eerie/eerie.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/eerie/eerie2.png"
+    }
+  ]
+}

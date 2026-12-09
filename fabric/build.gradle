@@ -1,0 +1,71 @@
+def mc = project.minecraft_version
+// Minecraft before 26.1 ships obfuscated and needs Loom's remapping plugin; 26.1 and later run as compiled.
+def obfuscated = mc.startsWith('1.')
+
+apply plugin: obfuscated ? 'net.fabricmc.fabric-loom-remap' : 'net.fabricmc.fabric-loom'
+
+def accessWidener = rootProject.file("fabric/src/main/resources-variants/${mc}/fabric/wanderers_journal.accesswidener")
+
+loom {
+    accessWidenerPath = accessWidener.exists() ? accessWidener : rootProject.file('fabric/src/main/resources/wanderers_journal.accesswidener')
+    if (obfuscated) {
+        mixin {
+            useLegacyMixinAp = true
+        }
+    }
+    runs {
+        client {
+            client()
+            programArgs "--username", "Dev"
+            runDir project.relativePath(project.rootProject.file("run/fabric-${mc}"))
+        }
+        server {
+            server()
+            runDir project.relativePath(project.rootProject.file("run/fabric-server-${mc}"))
+        }
+    }
+}
+
+dependencies {
+    // minecraft_artifact names a prerelease (26.4-rc-1) while the node, jar and run folder keep the release name.
+    minecraft "com.mojang:minecraft:${project.findProperty('minecraft_artifact') ?: mc}"
+    if (obfuscated) {
+        mappings loom.layered {
+            officialMojangMappings()
+            parchment "org.parchmentmc.data:parchment-${project.parchment_minecraft_version}:${project.parchment_mappings_version}@zip"
+        }
+        modImplementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
+        modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+        modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+    } else {
+        implementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
+        implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+        compileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+    }
+}
+
+tasks.named('jar', Jar) {
+    from(rootProject.files('LICENSE', 'CREDITS.md')) {
+        into 'META-INF'
+    }
+}
+
+tasks.named(obfuscated ? 'remapJar' : 'jar') {
+    destinationDirectory = shippedLibs
+}
+
+processResources {
+    def replacements = [
+            version: project.version,
+            mod_id: project.mod_id,
+            mod_name: project.mod_name,
+            mod_author: project.mod_author,
+            mod_description: project.mod_description,
+            minecraft_version_range: project.fabric_minecraft_version_range,
+            java_version: project.java_version
+    ]
+    inputs.properties replacements
+    filesMatching('fabric.mod.json') {
+        expand replacements
+    }
+}

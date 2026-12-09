@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contributors": [
+    "Pelemeshek - interface art",
+    "Freesound CC0 authors - sounds, see CREDITS.md"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "icon": "icon.png",
+  "environment": "*",
+  "accessWidener": "wanderers_journal.accesswidener",
+  "entrypoints": {
+    "main": [
+      "dev.elifian.journal.fabric.WanderersJournalFabric"
+    ],
+    "client": [
+      "dev.elifian.journal.fabric.client.WanderersJournalFabricClient"
+    ],
+    "modmenu": [
+      "dev.elifian.journal.fabric.client.WanderersJournalModMenu"
+    ]
+  },
+  "mixins": [
+    "mixins/wanderers_journal.mixins.json",
+    {
+      "config": "mixins/wanderers_journal.client.mixins.json",
+      "environment": "client"
+    },
+    "mixins/wanderers_journal.fabric.mixins.json",
+    {
+      "config": "mixins/wanderers_journal.fabric.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "${minecraft_version_range}",
+    "java": ">=${java_version}",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "exposure": ">=1.9",
+    "modmenu": "*"
+  }
+}

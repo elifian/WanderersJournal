@@ -1,0 +1,9 @@
+{
+  "dimensions": [
+    "astral_dimension:astral_dimension",
+    "astral_dimension:setback"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/astral/stars.png"
+  ]
+}

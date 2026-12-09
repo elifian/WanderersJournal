@@ -1,0 +1,19 @@
+{
+  "stitch": {
+    "wanderers_journal:nether_bridge": "both",
+    "wanderers_journal:nether_bridge_end_x": "horizontal",
+    "wanderers_journal:nether_bridge_end_z": "vertical",
+    "wanderers_journal:nether_bridge_gate": "both",
+    "wanderers_journal:nether_bridge_x": "horizontal",
+    "wanderers_journal:nether_bridge_z": "vertical",
+    "wanderers_journal:nether_hall": "both",
+    "wanderers_journal:nether_throne": "both",
+    "wanderers_journal:nether_tower": "both",
+    "wanderers_journal:nether_wall": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/structures/nether_fort_stairs.png"
+    }
+  ]
+}

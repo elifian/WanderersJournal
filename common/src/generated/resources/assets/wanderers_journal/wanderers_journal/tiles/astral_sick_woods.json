@@ -1,0 +1,21 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_dark_hive": "both",
+    "wanderers_journal:astral_sludgy_wasteland": "both",
+    "wanderers_journal:astral_void_postrum_reef": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sick_woods/astral_sick_woods.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sick_woods/astral_sick_woods2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sick_woods/astral_sick_woods3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/sick_woods/astral_sick_woods4.png"
+    }
+  ]
+}

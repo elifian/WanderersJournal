@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "wanderers_journal:item/map_copy"
+  }
+}

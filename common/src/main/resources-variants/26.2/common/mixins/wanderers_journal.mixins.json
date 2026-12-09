@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "dev.elifian.journal.common.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "AbstractVillagerMixin",
+    "InventoryMixin",
+    "LevelChunkMixin",
+    "PlayerAdvancementsMixin",
+    "PlayerEquipmentMixin",
+    "ServerPlayerGameModeMixin"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "dev.elifian.journal.common.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "ClientLevelDataAccessor",
+    "CreativeModeTabMixin",
+    "FontAccessor",
+    "GameRendererMixin",
+    "GuiMixin",
+    "MarkerRendererMixin",
+    "MinecraftMixin",
+    "MultiPlayerGameModeMixin",
+    "ToastComponentMixin",
+    "ToastInstanceAccessor"
+  ]
+}

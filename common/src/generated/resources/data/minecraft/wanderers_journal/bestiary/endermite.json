@@ -1,0 +1,8 @@
+{
+  "habitat": {
+    "dimensions": [
+      "minecraft:overworld",
+      "minecraft:the_end"
+    ]
+  }
+}

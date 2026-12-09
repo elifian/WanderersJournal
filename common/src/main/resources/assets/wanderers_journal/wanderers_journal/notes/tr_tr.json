@@ -1,0 +1,609 @@
+{
+  "biomes": [
+    {
+      "match": [
+        "minecraft:mushroom_fields"
+      ],
+      "notes": [
+        "dev mantarlar",
+        "kırmızı inekler?",
+        "canavar yok",
+        "toprak yaylanıyor",
+        "gri çimen",
+        "burada uyunur",
+        "tuhaf ada",
+        "toprak kokuyor",
+        "günlerce çorba",
+        "sporlar",
+        "ağaç yok",
+        "mantar kokusu"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:cherry_grove"
+      ],
+      "notes": [
+        "pembe taç yapraklar",
+        "kiraz ağaçları",
+        "her yer çiçekte",
+        "sessiz ve pembe",
+        "saçımda yapraklar",
+        "arılar vızıldıyor",
+        "rüya gibi",
+        "sırta dek pembe",
+        "yumuşak toprak",
+        "güzel bir yer",
+        "tatlı hava",
+        "saçımda taç yaprağı"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_ocean"
+      ],
+      "notes": [
+        "açık deniz",
+        "kara görünmüyor",
+        "sandal lazım",
+        "bütün gün dalga",
+        "tuzlu rüzgâr",
+        "derin ve karanlık",
+        "bir ada mı?",
+        "altta boğulmuşlar",
+        "balıklar sıçrıyor",
+        "dipte tapınak mı?",
+        "batık gemi mi?",
+        "deniz bitmiyor"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_beach"
+      ],
+      "notes": [
+        "kum ve kabuklar",
+        "kıyıya çıkılır",
+        "gelgit yükseliyor",
+        "kaplumbağa yuvaları",
+        "karaya vuran odun",
+        "ıslak çizmeler",
+        "izler silinmiş",
+        "sakin koy",
+        "gömülü sandık mı?",
+        "her yer tuz",
+        "akşam cezir",
+        "kumda deniz kabuğu"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_river"
+      ],
+      "notes": [
+        "yukarıda sığlık?",
+        "güçlü akıntı",
+        "tatlı su",
+        "akıntı yönünde git",
+        "yürüyerek geçilmez",
+        "sazlar",
+        "burada balık var",
+        "soğuk su",
+        "doğuya kıvrılıyor",
+        "kıyıda kil",
+        "şeker kamışı",
+        "akıntı sert mi?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "notes": [
+        "dize kadar çamur",
+        "sivrisinekler",
+        "cadı kulübesi mi?",
+        "geceleri balçıklar",
+        "su kötü",
+        "her yer kurbağa",
+        "her yer kök",
+        "çürük kokusu",
+        "ıslak zemin",
+        "nilüferler",
+        "her şey sarmaşık",
+        "sık mangrovlar"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:desert"
+      ],
+      "notes": [
+        "gölgelik yok",
+        "su bitti",
+        "çizmede kum",
+        "piramit mi?",
+        "kaktüs, dikkat",
+        "gündüz kavurucu",
+        "kuru kuyu",
+        "mumyalar mı?",
+        "kumda kemikler",
+        "serap mı?",
+        "kum tepeleri kayıyor",
+        "kumtaşı evler"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_badlands"
+      ],
+      "notes": [
+        "kızıl toprak",
+        "çizgili yarlar",
+        "tepelerde altın mı?",
+        "eski bir maden",
+        "kupkuru",
+        "paslı raylar",
+        "rengârenk kil",
+        "kanyonlar",
+        "kuru çalılar",
+        "tek ot yok",
+        "kuyularda örümcek",
+        "kızıl kil"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_jungle"
+      ],
+      "notes": [
+        "fazla yeşil",
+        "bitmeyen sarmaşık",
+        "papağan çığlıkları",
+        "kakao çekirdekleri",
+        "tapınak mı?",
+        "güneşi kaybettim",
+        "sıcak ve nemli",
+        "pala lazım",
+        "yabani karpuz",
+        "oselotlar mı?",
+        "dev ağaçlar",
+        "bambu, panda mı?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks"
+      ],
+      "notes": [
+        "kar körlüğü",
+        "kürk al",
+        "buz sivrileri",
+        "her şey donmuş",
+        "kutup ayıları",
+        "başıboşlar mı?",
+        "parmaklar uyuştu",
+        "ufka dek beyaz",
+        "öğlen kırağı",
+        "iglo mu?",
+        "derin kar yığını",
+        "ateşsiz uyuma"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_taiga"
+      ],
+      "notes": [
+        "kara çamlar",
+        "tilkiler",
+        "tatlı yemişler",
+        "gece uluma sesi",
+        "yosun ve taş",
+        "reçine kokusu",
+        "mantarlar",
+        "bir kulübe mi?",
+        "yerde çam iğneleri",
+        "büyük eğrelti",
+        "uzun ladinler",
+        "reçine havada"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_mountain"
+      ],
+      "notes": [
+        "hava seyrek",
+        "kayalarda keçiler",
+        "kar çizgisi",
+        "dik tırmanış",
+        "taş düşüyor",
+        "zirveden manzara",
+        "zümrüt mü?",
+        "patikada buz",
+        "aşılmıyor",
+        "bir geçit mi?",
+        "bulutlar aşağıda",
+        "yüksek yayla"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_savanna"
+      ],
+      "notes": [
+        "düz ve altın sarısı",
+        "akasya gölgesi",
+        "yabani atlar",
+        "lamalar mı?",
+        "kuru ot",
+        "ufuk açık",
+        "batıda fırtına",
+        "bir plato",
+        "ılık toz",
+        "akasya köyü mü?",
+        "bütün gün güneş",
+        "altın otlar"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:dark_forest"
+      ],
+      "notes": [
+        "gündüz bile karanlık",
+        "koca mantarlar",
+        "kapalı gök",
+        "gökyüzü görünmüyor",
+        "bir konak, derler",
+        "eller gibi dallar",
+        "kuş sesi yok",
+        "bol meşale al",
+        "kımıldayan gölge",
+        "küf kokusu",
+        "ışık girmiyor",
+        "patika yutulmuş"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_forest"
+      ],
+      "notes": [
+        "beyaz huşlar",
+        "karanlık örtü",
+        "kökler ayağa takılır",
+        "iyi kereste",
+        "meşe ve huş",
+        "bir konak mı?",
+        "her yerde çiçek",
+        "ağaçlarda kayboldum",
+        "elmalar düşüyor",
+        "koyu gölge",
+        "bir açıklık",
+        "ev gibi mantarlar"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow"
+      ],
+      "notes": [
+        "açık çayır",
+        "kolay yürüyüş",
+        "inekler otluyor",
+        "ayçiçekleri doğuya",
+        "köy yakın mı?",
+        "yabani buğday",
+        "atlar",
+        "çimende rüzgâr",
+        "ufka dek düz",
+        "çiftlik için iyi",
+        "çiçekte arılar",
+        "sonsuz rüzgâr"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:crimson_forest"
+      ],
+      "notes": [
+        "kızıl orman",
+        "hoglinler yakında",
+        "sporlar uçuşuyor",
+        "kızıl sarmaşıklar",
+        "sıcak ve kırmızı",
+        "ağlayan sarmaşıklar",
+        "piglinler avda",
+        "yaprak yerine siğil",
+        "kan rengi ışık",
+        "zor görünüyor",
+        "kırmızı yosun",
+        "yüzümde sıcaklık"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:warped_forest"
+      ],
+      "notes": [
+        "mavi orman",
+        "burada endermanlar",
+        "garip bir huzur",
+        "çarpık mantarlar",
+        "turkuaz ışıltı",
+        "hoglin yok",
+        "kıvrık sarmaşıklar",
+        "tuhaf sessizlik",
+        "mantar ışıkları",
+        "soğuk görünüyor",
+        "burada av yok",
+        "gök değil, mavi"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:soul_sand_valley"
+      ],
+      "notes": [
+        "ilerlemek zor",
+        "mavi ateş",
+        "dev kemikler",
+        "iskeletler",
+        "ruhlar inliyor",
+        "kum ayakları çekiyor",
+        "fosiller",
+        "ghastlar yakın",
+        "rüzgâr uluyor",
+        "gri toz",
+        "durma burada",
+        "kum fısıldıyor"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:basalt_deltas"
+      ],
+      "notes": [
+        "kara sütunlar",
+        "magma küpleri",
+        "kül yağıyor",
+        "keskin kayalar",
+        "tırman ya da yan",
+        "gri ve kasvetli",
+        "bazalt basamaklar",
+        "lav gölcükleri",
+        "geçit yok",
+        "yoğun duman",
+        "bilek burkuldu",
+        "sütun sütun zemin"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:nether_wastes"
+      ],
+      "notes": [
+        "kül diyarı",
+        "kuru sıcak",
+        "kızıl kaya",
+        "uzakta lav",
+        "ateşsiz duman",
+        "çatlak zemin",
+        "uzakta piglinler",
+        "ghast iniltisi",
+        "ateş birikintileri",
+        "dilde kül tadı",
+        "botun altında magma",
+        "yerde kemikler mi?"
+      ]
+    }
+  ],
+  "dimensions": {
+    "minecraft:the_end": [
+      "altında hiçbir şey yok",
+      "sessizlik",
+      "boşluk",
+      "uzun gölgeler",
+      "kenara dikkat",
+      "mor ışık",
+      "zemin yok",
+      "karanlıkta gözler",
+      "henüz gelmedim",
+      "uzak",
+      "dönüş yok mu?",
+      "adalar kayıyor mu?",
+      "solgun taş",
+      "hiç rüzgâr yok",
+      "onlara bakma",
+      "uzakta kuleler",
+      "havada taşlar",
+      "inciler ulaşmıyor",
+      "az kalsın düştüm",
+      "ne gün ne gece",
+      "ejderhanın göğü",
+      "blok al",
+      "süzülür gibi",
+      "haritanın sonu",
+      "soğuk ve durgun",
+      "kara kanatlar",
+      "koro ormanı",
+      "şehir kuleleri",
+      "demirli gemi mi?",
+      "shulkerlar mı?",
+      "mor kuleler",
+      "gemide kanat mı?",
+      "eve geçit mi?",
+      "ejderha öldü mü?",
+      "mat End taşı",
+      "ekşi meyve",
+      "sayısız ada"
+    ],
+    "minecraft:the_nether": [
+      "çok sıcak",
+      "kül",
+      "kükürt kokuyor",
+      "su yok",
+      "lav?",
+      "ghast sesleri",
+      "kızıl pus",
+      "oyalanma",
+      "her yer ateş",
+      "henüz gelmedim",
+      "etrafından dolaş",
+      "zemin uğulduyor",
+      "çizmeler tütüyor",
+      "gökyüzü yok",
+      "tavandan ateş damlıyor",
+      "piglinler altın ister",
+      "hiç köprü yok",
+      "tepede ışıktaşı",
+      "kale duvarı mı?",
+      "bir şey haykırıyor",
+      "kavurucu rüzgâr",
+      "altını çıkarma",
+      "aşağıda lav denizi",
+      "gözler yanıyor",
+      "kara iskeletler",
+      "uyumak imkânsız"
+    ]
+  },
+  "near": {
+    "death": [
+      "burada öldüm",
+      "eşyalarım?",
+      "kötü anılar",
+      "bir daha asla",
+      "zor döndüm",
+      "çantam kaldı",
+      "uğursuz yer",
+      "burada düştüm",
+      "yakında bir mezar",
+      "silahlı git",
+      "fazla aceleci",
+      "önce dua et"
+    ],
+    "rumor": [
+      "altın var diyorlar",
+      "bir masal getirdi",
+      "sadece söylenti",
+      "tüccara sor",
+      "bakmaya değer",
+      "meyhanede duydum",
+      "öyle diyorlar",
+      "kim bilir",
+      "denizci hikâyesi",
+      "yeri bul",
+      "bir sarhoş yemin etti",
+      "çemberi tara"
+    ],
+    "structure": [
+      "önde duvarlar",
+      "biri bunu yapmış",
+      "çatılar görünüyor",
+      "taş işçiliği",
+      "el yapımı",
+      "kuleler, belki?",
+      "oraya bir patika",
+      "burada kim yaşıyor?",
+      "dizilmiş taşlar",
+      "eski taşlar",
+      "içeride ışık mı?",
+      "kapılar kilitli mi?"
+    ]
+  },
+  "notes": [
+    "henüz gelmedim",
+    "su?",
+    "gürültülü",
+    "haritada yok",
+    "bir şey görülmedi",
+    "batıdan rüzgâr",
+    "kuzeyde duman",
+    "eski izler",
+    "etrafından dolaş",
+    "fazla sessiz",
+    "patika yok",
+    "izi kaybettim",
+    "geceleri soğuk",
+    "dik?",
+    "bataklık?",
+    "bir köy, belki",
+    "çan sesi duydum",
+    "kötü zemin",
+    "sis",
+    "biri burada kamp kurmuş",
+    "sonra bak",
+    "bir zamanlar yol",
+    "kuru",
+    "kurtlar?",
+    "uzak",
+    "bütün gün yağmur",
+    "köprü yok",
+    "hiçbir haritada yok",
+    "geri dön",
+    "ötesi deniz?",
+    "harabeler, dedi bir tüccar",
+    "daire çizen kuşlar",
+    "burada bir şey yok",
+    "yerlilere sor",
+    "iki günlük yol?",
+    "harita burada biter",
+    "boş sayfa",
+    "doğuda iyi su",
+    "uzun dolambaç",
+    "akşamüstü fırtına",
+    "bir sikke buldum",
+    "ip al",
+    "koyun izleri",
+    "odun yok",
+    "uzakta bir fener",
+    "yankı",
+    "tuhaf taşlar",
+    "tepeler mi?",
+    "ateşi kim yaktı?",
+    "izler benim değil",
+    "meşale söndü",
+    "pusula dönüyor mu?",
+    "nehir sesi gibi",
+    "alçak bulutlar",
+    "son ekmeği yedim",
+    "kestirme? hayır",
+    "eski bir kuyu",
+    "dereyi takip et",
+    "değmez",
+    "bir mağara mı?",
+    "çok arı var",
+    "dikkat, uçurum",
+    "şifalı otlar var",
+    "ağaçlar seyreliyor",
+    "kötü uyudum",
+    "yağmur kokusu",
+    "biri izliyordu",
+    "sel götürmüş",
+    "sırttan mı?",
+    "adımları say",
+    "mürekkep bitiyor",
+    "yaya olmaz",
+    "geceleri ışıklar",
+    "iyi otlak",
+    "belki yarın",
+    "bir boru sesi",
+    "yol ikiye ayrılıyor",
+    "yıldızları izle",
+    "köpek sesi mi?",
+    "kulaktan dolma",
+    "bahara dönerim",
+    "acele yok"
+  ]
+}

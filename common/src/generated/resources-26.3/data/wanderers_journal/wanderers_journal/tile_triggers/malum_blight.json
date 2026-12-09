@@ -1,0 +1,8 @@
+{
+  "blocks": [
+    "#consort:atlas_blight"
+  ],
+  "min": 8,
+  "priority": 100,
+  "tile": "wanderers_journal:malum_blight"
+}

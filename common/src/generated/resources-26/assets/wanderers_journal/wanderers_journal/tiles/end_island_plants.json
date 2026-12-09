@@ -1,0 +1,16 @@
+{
+  "stitch": {
+    "wanderers_journal:end_island": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/end/island/end_island.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/end/island_plants/end_island_plants.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/end/island_plants/end_island_plants2.png"
+    }
+  ]
+}

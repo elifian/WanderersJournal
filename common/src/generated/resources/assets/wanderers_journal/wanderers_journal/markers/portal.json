@@ -1,0 +1,5 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/portal.png",
+  "name": "marker.wanderers_journal.type.portal",
+  "order": 3
+}

@@ -1,0 +1,33 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_astral_badlands": "both",
+    "wanderers_journal:astral_dark_hive": "both",
+    "wanderers_journal:astral_dead_coral_reef": "both",
+    "wanderers_journal:astral_electric_swamp": "both",
+    "wanderers_journal:astral_fiery_birch_forest": "both",
+    "wanderers_journal:astral_fiery_forest": "both",
+    "wanderers_journal:astral_frozen_harsh_barrens": "both",
+    "wanderers_journal:astral_frozen_postrum_reef": "both",
+    "wanderers_journal:astral_lunar_canyon": "both",
+    "wanderers_journal:astral_pyrite_lunar_fields": "both",
+    "wanderers_journal:astral_sick_woods": "both",
+    "wanderers_journal:astral_sludgy_wasteland": "both",
+    "wanderers_journal:astral_soul_fiery_forest": "both",
+    "wanderers_journal:astral_synapse": "both",
+    "wanderers_journal:astral_void_postrum_reef": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/faded_electric_swamp/astral_faded_electric_swamp.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/faded_electric_swamp/astral_faded_electric_swamp2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/faded_electric_swamp/astral_faded_electric_swamp3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/faded_electric_swamp/astral_faded_electric_swamp4.png"
+    }
+  ]
+}

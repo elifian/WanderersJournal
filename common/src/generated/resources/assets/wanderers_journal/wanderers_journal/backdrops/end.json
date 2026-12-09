@@ -1,0 +1,10 @@
+{
+  "dimensions": [
+    "minecraft:the_end"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/backdrop/end/stars_1.png",
+    "wanderers_journal:textures/gui/journal/backdrop/end/stars_2.png",
+    "wanderers_journal:textures/gui/journal/backdrop/end/void.png"
+  ]
+}

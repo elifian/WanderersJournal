@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    "#consort:atlas_taint"
+  ],
+  "except_biome_namespaces": [
+    "thaumaturge"
+  ],
+  "min": 8,
+  "priority": 100,
+  "tile": "wanderers_journal:thaumaturge_taint"
+}

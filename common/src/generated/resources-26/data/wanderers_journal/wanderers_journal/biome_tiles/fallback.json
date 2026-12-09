@@ -1,0 +1,233 @@
+[
+  {
+    "biomes": [
+      "#c:is_birch_forest"
+    ],
+    "hills": "wanderers_journal:birch_hills",
+    "peaks": "wanderers_journal:mountains",
+    "priority": -36,
+    "tile": "wanderers_journal:birch"
+  },
+  {
+    "biomes": [
+      "#c:is_void"
+    ],
+    "priority": -10,
+    "tile": "wanderers_journal:end_void"
+  },
+  {
+    "biomes": [
+      "#c:is_end",
+      "#minecraft:is_end"
+    ],
+    "priority": -11,
+    "tile": "wanderers_journal:end_island"
+  },
+  {
+    "biomes": [
+      "#c:is_nether",
+      "#minecraft:is_nether"
+    ],
+    "priority": -15,
+    "tile": "wanderers_journal:nether_wastes"
+  },
+  {
+    "biomes": [
+      "#c:is_mushroom"
+    ],
+    "priority": -20,
+    "tile": "wanderers_journal:mushroom"
+  },
+  {
+    "biomes": [
+      "#c:is_aquatic_icy"
+    ],
+    "priority": -21,
+    "tile": "wanderers_journal:ice"
+  },
+  {
+    "biomes": [
+      "#c:is_deep_ocean",
+      "#minecraft:is_deep_ocean"
+    ],
+    "priority": -22,
+    "tile": "wanderers_journal:deep_ocean"
+  },
+  {
+    "biomes": [
+      "#c:is_ocean",
+      "#minecraft:is_ocean"
+    ],
+    "priority": -23,
+    "tile": "wanderers_journal:water"
+  },
+  {
+    "biomes": [
+      "#c:is_river",
+      "#minecraft:is_river"
+    ],
+    "priority": -24,
+    "tile": "wanderers_journal:ow_river"
+  },
+  {
+    "biomes": [
+      "#c:is_stony_shores"
+    ],
+    "priority": -25,
+    "tile": "wanderers_journal:rock_shore"
+  },
+  {
+    "biomes": [
+      "#c:is_beach",
+      "#minecraft:is_beach"
+    ],
+    "priority": -26,
+    "tile": "wanderers_journal:shore"
+  },
+  {
+    "biomes": [
+      "#c:is_swamp"
+    ],
+    "hills": "wanderers_journal:swamp_hills",
+    "priority": -27,
+    "tile": "wanderers_journal:swamp"
+  },
+  {
+    "biomes": [
+      "#c:is_jungle",
+      "#minecraft:is_jungle"
+    ],
+    "hills": "wanderers_journal:jungle_hills",
+    "peaks": "wanderers_journal:mountains",
+    "priority": -28,
+    "tile": "wanderers_journal:jungle"
+  },
+  {
+    "biomes": [
+      "#c:is_badlands",
+      "#minecraft:is_badlands"
+    ],
+    "hills": "wanderers_journal:plateau_mesa",
+    "priority": -29,
+    "tile": "wanderers_journal:mesa"
+  },
+  {
+    "biomes": [
+      "#c:is_desert"
+    ],
+    "hills": "wanderers_journal:desert_hills",
+    "peaks": "wanderers_journal:mountains_naked",
+    "priority": -30,
+    "tile": "wanderers_journal:desert"
+  },
+  {
+    "biomes": [
+      "#c:is_savanna",
+      "#minecraft:is_savanna"
+    ],
+    "hills": "wanderers_journal:savanna_cliffs",
+    "priority": -31,
+    "tile": "wanderers_journal:savanna"
+  },
+  {
+    "biomes": [
+      "#c:is_icy",
+      "#c:is_snowy"
+    ],
+    "hills": "wanderers_journal:snow_hills",
+    "peaks": "wanderers_journal:mountains_snow_caps",
+    "priority": -32,
+    "tile": "wanderers_journal:snow"
+  },
+  {
+    "biomes": [
+      "#c:is_mountain",
+      "#minecraft:is_mountain"
+    ],
+    "priority": -33,
+    "tile": "wanderers_journal:mountains"
+  },
+  {
+    "biomes": [
+      "#c:is_hill",
+      "#c:is_windswept",
+      "#minecraft:is_hill"
+    ],
+    "hills": "wanderers_journal:mountains_naked",
+    "priority": -34,
+    "tile": "wanderers_journal:hills"
+  },
+  {
+    "biomes": [
+      "#c:is_taiga",
+      "#minecraft:is_taiga"
+    ],
+    "hills": "wanderers_journal:pines_hills",
+    "peaks": "wanderers_journal:mountains",
+    "priority": -35,
+    "tile": "wanderers_journal:pines"
+  },
+  {
+    "biomes": [
+      "#c:is_flower_forest"
+    ],
+    "hills": "wanderers_journal:forest_hills",
+    "peaks": "wanderers_journal:mountains",
+    "priority": -37,
+    "tile": "wanderers_journal:forest_flowers"
+  },
+  {
+    "biomes": [
+      "#c:is_forest"
+    ],
+    "hills": "wanderers_journal:forest_hills",
+    "peaks": "wanderers_journal:mountains",
+    "priority": -38,
+    "tile": "wanderers_journal:forest"
+  },
+  {
+    "biomes": [
+      "#c:is_plains"
+    ],
+    "hills": "wanderers_journal:hills",
+    "peaks": "wanderers_journal:mountains_naked",
+    "priority": -39,
+    "tile": "wanderers_journal:plains"
+  },
+  {
+    "biomes": [
+      "#c:is_cave",
+      "#c:is_underground"
+    ],
+    "priority": -40,
+    "tile": "wanderers_journal:cave_walls"
+  },
+  {
+    "biomes": [
+      "#c:is_sandy"
+    ],
+    "hills": "wanderers_journal:desert_hills",
+    "peaks": "wanderers_journal:mountains_naked",
+    "priority": -41,
+    "tile": "wanderers_journal:desert"
+  },
+  {
+    "biomes": [
+      "#c:is_dense_vegetation"
+    ],
+    "hills": "wanderers_journal:forest_hills",
+    "peaks": "wanderers_journal:mountains",
+    "priority": -42,
+    "tile": "wanderers_journal:forest"
+  },
+  {
+    "biomes": [
+      "#c:is_overworld",
+      "#minecraft:is_overworld"
+    ],
+    "hills": "wanderers_journal:hills",
+    "peaks": "wanderers_journal:mountains_naked",
+    "priority": -100,
+    "tile": "wanderers_journal:plains"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "biomes": [
+      "the_sift:ichor_snowy_peaks"
+    ],
+    "tile": "wanderers_journal:mountains_snow_caps"
+  },
+  {
+    "biomes": [
+      "the_sift:coral_forest"
+    ],
+    "tile": "wanderers_journal:sift_coral_forest"
+  },
+  {
+    "biomes": [
+      "the_sift:coral_meadow"
+    ],
+    "tile": "wanderers_journal:sift_coral_meadow"
+  },
+  {
+    "biomes": [
+      "the_sift:corrupted_sift"
+    ],
+    "tile": "wanderers_journal:sift_corrupted"
+  },
+  {
+    "biomes": [
+      "the_sift:organic_desert"
+    ],
+    "tile": "wanderers_journal:sift_organic_desert"
+  },
+  {
+    "biomes": [
+      "the_sift:overgrown_clearing"
+    ],
+    "tile": "wanderers_journal:sift_overgrown_clearing"
+  },
+  {
+    "biomes": [
+      "the_sift:overgrown_forest"
+    ],
+    "tile": "wanderers_journal:sift_overgrown_forest"
+  },
+  {
+    "biomes": [
+      "the_sift:sift_wastes"
+    ],
+    "tile": "wanderers_journal:sift_wastes"
+  }
+]

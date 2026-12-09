@@ -1,0 +1,8 @@
+{
+  "chapters": [
+    "wanderers_journal:structures"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/structures/bricks.png"
+  ]
+}

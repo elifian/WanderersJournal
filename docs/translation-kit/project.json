@@ -1,0 +1,182 @@
+{
+  "name": {
+    "en": "Wanderer's Journal",
+    "ru": "Дневник странника"
+  },
+  "modId": "wanderers_journal",
+  "icon": "icon.png",
+  "repo": {
+    "owner": "elifian",
+    "name": "WanderersJournal",
+    "branch": "main"
+  },
+  "source": "en_us",
+  "compareDefault": "ru_ru",
+  "workFolder": "wanderers_journal_translation",
+  "titleFont": "title",
+  "fonts": {
+    "quill_pixel": {
+      "label": "Quill Pixel",
+      "file": "fonts/quill_pixel.json"
+    },
+    "quill_script": {
+      "label": "Quill Script",
+      "file": "fonts/quill_script.json"
+    },
+    "quill": {
+      "label": "Quill",
+      "file": "fonts/quill.json"
+    },
+    "title": {
+      "label": "Marck Script",
+      "file": "fonts/MarckScript-Regular.ttf"
+    }
+  },
+  "lang": {
+    "path": "common/src/main/resources/assets/wanderers_journal/lang/{locale}.json",
+    "packPath": "assets/wanderers_journal/lang/{locale}.json",
+    "fonts": [
+      "quill_pixel",
+      "quill_script"
+    ],
+    "sameAsEnglish": [
+      "stroke.wanderers_journal.toolbar.hex_hint",
+      "journal.wanderers_journal.coordinates"
+    ],
+    "groups": {
+      "config": {
+        "en": "Settings",
+        "ru": "Настройки"
+      },
+      "journal": {
+        "en": "Journal",
+        "ru": "Журнал"
+      },
+      "bestiary": {
+        "en": "Bestiary",
+        "ru": "Бестиарий"
+      },
+      "commands": {
+        "en": "Commands",
+        "ru": "Команды"
+      },
+      "marker": {
+        "en": "Markers",
+        "ru": "Метки"
+      },
+      "item": {
+        "en": "Items",
+        "ru": "Предметы"
+      },
+      "message": {
+        "en": "Messages",
+        "ru": "Сообщения"
+      },
+      "rumor": {
+        "en": "Rumours",
+        "ru": "Слухи"
+      },
+      "stroke": {
+        "en": "Drawing",
+        "ru": "Рисование"
+      },
+      "key": {
+        "en": "Key bindings",
+        "ru": "Клавиши"
+      },
+      "find": {
+        "en": "Finds",
+        "ru": "Находки"
+      },
+      "disconnect": {
+        "en": "Connection",
+        "ru": "Подключение"
+      },
+      "pack": {
+        "en": "Resource pack",
+        "ru": "Ресурспак"
+      }
+    }
+  },
+  "phraseLists": [
+    {
+      "id": "notes",
+      "label": {
+        "en": "Map notes",
+        "ru": "Заметки на карте"
+      },
+      "path": "common/src/main/resources/assets/wanderers_journal/wanderers_journal/notes/{locale}.json",
+      "packPath": "assets/wanderers_journal/wanderers_journal/notes/{locale}.json",
+      "fonts": [
+        "quill"
+      ],
+      "parts": [
+        {
+          "key": "notes",
+          "shape": "lines",
+          "label": {
+            "en": "General notes",
+            "ru": "Общие заметки"
+          }
+        },
+        {
+          "key": "dimensions",
+          "shape": "named",
+          "idLabel": "dimension",
+          "label": {
+            "en": "Dimensions",
+            "ru": "Измерения"
+          }
+        },
+        {
+          "key": "biomes",
+          "shape": "matched",
+          "matchKey": "match",
+          "linesKey": "notes",
+          "label": {
+            "en": "Biomes",
+            "ru": "Биомы"
+          }
+        },
+        {
+          "key": "near",
+          "shape": "named",
+          "idLabel": "near",
+          "title": {
+            "en": "Near {id}",
+            "ru": "Рядом с {id}"
+          },
+          "label": {
+            "en": "Near something",
+            "ru": "Рядом с чем-то"
+          }
+        }
+      ],
+      "emptyRule": {
+        "en": "Empty notes are left out. If this whole group stays empty, it is left out and the map uses the general notes here, not English.",
+        "ru": "Пустые заметки не попадут в пак. Если вся группа пуста, её не будет, и карта возьмёт общие заметки, а не английские."
+      },
+      "emptyRuleGeneral": {
+        "en": "Empty notes are left out. If no note in any group is filled, the pack has no notes file and the map keeps the English notes.",
+        "ru": "Пустые заметки не попадут в пак. Если не заполнено ни одной заметки, файла заметок в паке не будет, и карта оставит английские."
+      }
+    }
+  ],
+  "pack": {
+    "minFormat": 34,
+    "maxFormat": 104,
+    "description": "Wanderer's Journal translation: {locale}",
+    "fileName": "Wanderers Journal {locale}.zip"
+  },
+  "package": {
+    "archive": "wanderers_journal-translation-kit",
+    "output": "../../build/translate-kit",
+    "icon": "../../common/src/main/resources/assets/wanderers_journal/textures/item/journal.png",
+    "fonts": {
+      "quill_pixel": "../../common/src/main/resources/assets/wanderers_journal/font/quill_pixel.json",
+      "quill_script": "../../common/src/main/resources/assets/wanderers_journal/font/quill_script.json",
+      "quill": "../../common/src/main/resources/assets/wanderers_journal/font/quill.json",
+      "title": "https://github.com/google/fonts/raw/main/ofl/marckscript/MarckScript-Regular.ttf"
+    }
+  }
+}

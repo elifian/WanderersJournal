@@ -1,0 +1,23 @@
+{
+  "expires": 20,
+  "label": "rumor.wanderers_journal.ancient_city",
+  "max_distance": 10240,
+  "min_distance": 256,
+  "radius": 256,
+  "source": "rumor.wanderers_journal.ancient_city.source",
+  "target": {
+    "type": "structure",
+    "id": "minecraft:ancient_city"
+  },
+  "triggers": [
+    {
+      "type": "advancement",
+      "id": "minecraft:adventure/kill_mob_near_sculk_catalyst"
+    },
+    {
+      "type": "item_use",
+      "chance": 0.5,
+      "item": "minecraft:echo_shard"
+    }
+  ]
+}

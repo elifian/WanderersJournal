@@ -1,0 +1,19 @@
+{
+  "expires": 20,
+  "label": "rumor.wanderers_journal.monument",
+  "max_distance": 6144,
+  "min_distance": 512,
+  "radius": 256,
+  "source": "rumor.wanderers_journal.monument.source",
+  "target": {
+    "type": "structure",
+    "id": "minecraft:monument"
+  },
+  "triggers": [
+    {
+      "type": "villager_trade",
+      "chance": 0.2,
+      "profession": "minecraft:cartographer"
+    }
+  ]
+}

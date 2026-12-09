@@ -1,0 +1,55 @@
+[
+  {
+    "biomes": [
+      "hybrid_aquatic:coral_reef"
+    ],
+    "tile": "wanderers_journal:coral_reef"
+  },
+  {
+    "biomes": [
+      "hybrid_aquatic:deep_coral_reef",
+      "hybrid_aquatic:tropical_deep_coral_reef"
+    ],
+    "tile": "wanderers_journal:deep_coral_reef"
+  },
+  {
+    "biomes": [
+      "hybrid_aquatic:deep_warm_ocean"
+    ],
+    "tile": "wanderers_journal:ow_deep_warm_ocean"
+  },
+  {
+    "biomes": [
+      "hybrid_aquatic:tropical_river"
+    ],
+    "tile": "wanderers_journal:ow_tropical_river"
+  },
+  {
+    "biomes": [
+      "hybrid_aquatic:red_meadow"
+    ],
+    "tile": "wanderers_journal:red_meadow"
+  },
+  {
+    "biomes": [
+      "hybrid_aquatic:seagrass_bed"
+    ],
+    "tile": "wanderers_journal:seagrass_bed"
+  },
+  {
+    "biomes": [
+      "hybrid_aquatic:tide_pools"
+    ],
+    "tile": "wanderers_journal:tide_pools"
+  },
+  {
+    "biomes": [
+      "hybrid_aquatic:cold_trench",
+      "hybrid_aquatic:frozen_trench",
+      "hybrid_aquatic:lukewarm_trench",
+      "hybrid_aquatic:trench",
+      "hybrid_aquatic:warm_trench"
+    ],
+    "tile": "wanderers_journal:trench"
+  }
+]

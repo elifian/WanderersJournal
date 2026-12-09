@@ -1,0 +1,6 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/rumor.png",
+  "name": "marker.wanderers_journal.type.rumor",
+  "order": 100,
+  "picker": false
+}

@@ -1,0 +1,19 @@
+{
+  "groups": [
+    "wanderers_journal:nether_land"
+  ],
+  "stitch": {
+    "#wanderers_journal:nether_land": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/black_ice_glaciers/nether_black_ice_glaciers.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/black_ice_glaciers/nether_black_ice_glaciers2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/black_ice_glaciers/nether_black_ice_glaciers3.png"
+    }
+  ]
+}

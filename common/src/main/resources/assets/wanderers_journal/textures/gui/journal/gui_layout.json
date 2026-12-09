@@ -1,0 +1,48 @@
+{
+  "canvas": {
+    "w": 452,
+    "h": 309
+  },
+  "origin": "top-left of cover.png (source canvas 35,15); offsets are cover-relative pixels",
+  "sprites": {
+    "cover": {
+      "x": 0,
+      "y": 0,
+      "w": 391,
+      "h": 260
+    },
+    "map_sheet": {
+      "x": 11,
+      "y": -2,
+      "w": 362,
+      "h": 261
+    },
+    "compass": {
+      "x": 318,
+      "y": 203,
+      "w": 73,
+      "h": 65,
+      "needle_pivot": {
+        "x": 37.0,
+        "y": 28.0
+      },
+      "needle_pivot_cover": {
+        "x": 355,
+        "y": 231
+      }
+    },
+    "compass_needle": {
+      "x": 349,
+      "y": 211,
+      "w": 12,
+      "h": 40,
+      "pivot": {
+        "x": 6.0,
+        "y": 20.0
+      }
+    }
+  },
+  "tab_icon_drops": {
+    "bestiary": 1
+  }
+}

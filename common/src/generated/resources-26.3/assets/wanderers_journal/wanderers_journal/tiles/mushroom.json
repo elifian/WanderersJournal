@@ -1,0 +1,10 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/mushroom.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/mushroom2.png"
+    }
+  ]
+}

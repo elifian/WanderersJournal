@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/thaumaturge_taint/thaumaturge_taint.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/thaumaturge_taint/thaumaturge_taint2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/thaumaturge_taint/thaumaturge_taint3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/thaumaturge_taint/thaumaturge_taint4.png"
+    }
+  ]
+}

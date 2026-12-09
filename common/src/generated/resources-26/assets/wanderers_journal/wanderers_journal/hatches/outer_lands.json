@@ -1,0 +1,8 @@
+{
+  "dimensions": [
+    "thaumaturge:outer_lands"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/outer_lands/runes.png"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "flows_into": [
+    "wanderers_journal:ice"
+  ],
+  "stitch": {
+    "wanderers_journal:ice_spikes": "both",
+    "wanderers_journal:lava": "both",
+    "wanderers_journal:ravine": "both",
+    "wanderers_journal:snow_hills": "both",
+    "wanderers_journal:snow_pines": "both",
+    "wanderers_journal:snow_pines_hills": "both",
+    "wanderers_journal:water": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/snow.png",
+      "weight": 5
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/snow1.png",
+      "weight": 3
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/snow2.png",
+      "weight": 3
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/snow3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/snow4.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/snow5.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/snow6.png"
+    }
+  ]
+}

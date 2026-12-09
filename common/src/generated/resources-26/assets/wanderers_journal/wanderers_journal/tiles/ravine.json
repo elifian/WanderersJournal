@@ -1,0 +1,10 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/ravine.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/ravine2.png"
+    }
+  ]
+}

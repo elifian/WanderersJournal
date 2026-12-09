@@ -1,0 +1,10 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/cherry_grove.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/cherry_grove2.png"
+    }
+  ]
+}

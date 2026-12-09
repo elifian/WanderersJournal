@@ -1,0 +1,7 @@
+{
+  "habitat": {
+    "biomes": [
+      "#minecraft:has_structure/trial_chambers"
+    ]
+  }
+}

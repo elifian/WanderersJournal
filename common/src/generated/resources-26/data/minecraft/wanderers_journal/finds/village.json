@@ -1,0 +1,13 @@
+{
+  "description": "find.minecraft.village.description",
+  "kind": "wanderers_journal:structures",
+  "name": "find.minecraft.village",
+  "picture": "minecraft:village/plains/houses/plains_small_house_1",
+  "structures": [
+    "minecraft:village_plains",
+    "minecraft:village_desert",
+    "minecraft:village_savanna",
+    "minecraft:village_snowy",
+    "minecraft:village_taiga"
+  ]
+}

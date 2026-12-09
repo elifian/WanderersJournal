@@ -1,0 +1,10 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/jungle/jungle_hills.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/jungle/jungle_hills2.png"
+    }
+  ]
+}

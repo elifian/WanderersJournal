@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in the journal does not work or the game crashes.
+labels: [bug]
+body:
+  - type: dropdown
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      options:
+        - 1.21.1
+        - 26.1.2
+        - 26.2
+        - 26.3
+        - 26.4
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      options:
+        - NeoForge
+        - Fabric
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: Mod version
+      description: From the jar name, e.g. 0.1.1.
+    validations:
+      required: true
+  - type: dropdown
+    id: side
+    attributes:
+      label: Where
+      options:
+        - Singleplayer
+        - "Multiplayer: server with the mod"
+        - "Multiplayer: server without the mod"
+        - "Multiplayer: LAN world"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Link to latest.log or the crash report on mclo.gs or a gist.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Map, minimap or rendering mods matter most.

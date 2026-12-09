@@ -1,0 +1,28 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass2.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass3.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass4.png",
+      "weight": 2
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "stitch": {
+    "wanderers_journal:village_path_x": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/structures/village_path_z.png"
+    }
+  ]
+}

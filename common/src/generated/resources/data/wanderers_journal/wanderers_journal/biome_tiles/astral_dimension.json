@@ -1,0 +1,110 @@
+[
+  {
+    "biomes": [
+      "astral_dimension:amethyst_meadow"
+    ],
+    "tile": "wanderers_journal:astral_amethyst_meadow"
+  },
+  {
+    "biomes": [
+      "astral_dimension:astral_badlands"
+    ],
+    "tile": "wanderers_journal:astral_astral_badlands"
+  },
+  {
+    "biomes": [
+      "astral_dimension:coral_spines"
+    ],
+    "tile": "wanderers_journal:astral_coral_spines"
+  },
+  {
+    "biomes": [
+      "astral_dimension:dark_hive"
+    ],
+    "tile": "wanderers_journal:astral_dark_hive"
+  },
+  {
+    "biomes": [
+      "astral_dimension:dead_coral_reef"
+    ],
+    "tile": "wanderers_journal:astral_dead_coral_reef"
+  },
+  {
+    "biomes": [
+      "astral_dimension:electric_swamp"
+    ],
+    "tile": "wanderers_journal:astral_electric_swamp"
+  },
+  {
+    "biomes": [
+      "astral_dimension:faded_electric_swamp"
+    ],
+    "tile": "wanderers_journal:astral_faded_electric_swamp"
+  },
+  {
+    "biomes": [
+      "astral_dimension:fiery_birch_forest"
+    ],
+    "tile": "wanderers_journal:astral_fiery_birch_forest"
+  },
+  {
+    "biomes": [
+      "astral_dimension:fiery_forest"
+    ],
+    "tile": "wanderers_journal:astral_fiery_forest"
+  },
+  {
+    "biomes": [
+      "astral_dimension:frozen_harsh_barrens"
+    ],
+    "tile": "wanderers_journal:astral_frozen_harsh_barrens"
+  },
+  {
+    "biomes": [
+      "astral_dimension:frozen_postrum_reef"
+    ],
+    "tile": "wanderers_journal:astral_frozen_postrum_reef"
+  },
+  {
+    "biomes": [
+      "astral_dimension:lunar_canyon"
+    ],
+    "tile": "wanderers_journal:astral_lunar_canyon"
+  },
+  {
+    "biomes": [
+      "astral_dimension:pyrite_lunar_fields"
+    ],
+    "tile": "wanderers_journal:astral_pyrite_lunar_fields"
+  },
+  {
+    "biomes": [
+      "astral_dimension:sick_woods"
+    ],
+    "tile": "wanderers_journal:astral_sick_woods"
+  },
+  {
+    "biomes": [
+      "astral_dimension:sludgy_wasteland"
+    ],
+    "tile": "wanderers_journal:astral_sludgy_wasteland"
+  },
+  {
+    "biomes": [
+      "astral_dimension:soul_fiery_forest"
+    ],
+    "tile": "wanderers_journal:astral_soul_fiery_forest"
+  },
+  {
+    "biomes": [
+      "astral_dimension:synapse"
+    ],
+    "tile": "wanderers_journal:astral_synapse"
+  },
+  {
+    "biomes": [
+      "astral_dimension:void_postrum_reef"
+    ],
+    "tile": "wanderers_journal:astral_void_postrum_reef"
+  }
+]

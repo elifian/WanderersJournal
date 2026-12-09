@@ -1,0 +1,5 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/grave.png",
+  "name": "marker.wanderers_journal.type.grave",
+  "order": 4
+}

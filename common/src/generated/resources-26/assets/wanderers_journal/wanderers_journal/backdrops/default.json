@@ -1,0 +1,7 @@
+{
+  "textures": [
+    "wanderers_journal:textures/gui/journal/backdrop/default/specks.png",
+    "wanderers_journal:textures/gui/journal/backdrop/overworld/haze_1.png",
+    "wanderers_journal:textures/gui/journal/backdrop/overworld/haze_2.png"
+  ]
+}

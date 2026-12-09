@@ -1,0 +1,8 @@
+{
+  "chapters": [
+    "wanderers_journal:bestiary_other"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/creatures/paws.png"
+  ]
+}

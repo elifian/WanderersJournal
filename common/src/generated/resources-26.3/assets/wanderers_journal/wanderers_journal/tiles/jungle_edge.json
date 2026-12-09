@@ -1,0 +1,22 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/jungle/jungle_edge.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/jungle/jungle_edge2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/jungle/jungle_edge3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass4.png"
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "biomes": [
+    {
+      "match": [
+        "minecraft:mushroom_fields"
+      ],
+      "notes": [
+        "setas gigantes",
+        "¿vacas rojas?",
+        "ni un monstruo",
+        "suelo esponjoso",
+        "hierba gris",
+        "seguro para dormir",
+        "isla extraña",
+        "huele a tierra",
+        "sopa para días",
+        "esporas",
+        "ni un árbol",
+        "sombreros rojos"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:cherry_grove"
+      ],
+      "notes": [
+        "pétalos rosas",
+        "cerezos",
+        "todo en flor",
+        "quieto y rosa",
+        "pétalos en el pelo",
+        "zumban abejas",
+        "como un sueño",
+        "rosa hasta la cresta",
+        "suelo blando",
+        "buen sitio",
+        "aire dulce",
+        "pétalos en el agua"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_ocean"
+      ],
+      "notes": [
+        "mar abierto",
+        "ni tierra a la vista",
+        "hace falta un bote",
+        "olas todo el día",
+        "viento salado",
+        "hondo y oscuro",
+        "¿una isla?",
+        "ahogados abajo",
+        "peces saltando",
+        "¿templo en el fondo?",
+        "¿un naufragio?",
+        "el mar no acaba"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_beach"
+      ],
+      "notes": [
+        "arena y conchas",
+        "buen desembarco",
+        "sube la marea",
+        "nidos de tortuga",
+        "maderos varados",
+        "botas mojadas",
+        "huellas borradas",
+        "bahía tranquila",
+        "¿cofre enterrado?",
+        "sal en todo",
+        "bajamar al atardecer",
+        "gaviotas"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_river"
+      ],
+      "notes": [
+        "¿vado río arriba?",
+        "corriente fuerte",
+        "agua dulce",
+        "seguirlo río abajo",
+        "no se puede vadear",
+        "juncos",
+        "aquí hay peces",
+        "agua fría",
+        "curva al este",
+        "arcilla en la orilla",
+        "caña de azúcar",
+        "piedras para cruzar"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "notes": [
+        "barro hasta la rodilla",
+        "mosquitos",
+        "¿choza de bruja?",
+        "slimes de noche",
+        "agua mala",
+        "ranas por doquier",
+        "raíces y más raíces",
+        "huele a podrido",
+        "suelo empapado",
+        "nenúfares",
+        "lianas en todo",
+        "manglares espesos"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:desert"
+      ],
+      "notes": [
+        "sin sombra",
+        "se acabó el agua",
+        "arena en las botas",
+        "¿una pirámide?",
+        "cactus, cuidado",
+        "abrasador de día",
+        "un pozo seco",
+        "¿momias?",
+        "huesos en la arena",
+        "¿espejismo?",
+        "las dunas se mueven",
+        "casas de arenisca"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_badlands"
+      ],
+      "notes": [
+        "tierra roja",
+        "acantilados rayados",
+        "¿oro en los cerros?",
+        "una mina vieja",
+        "seco como un hueso",
+        "raíles oxidados",
+        "arcilla de colores",
+        "cañones",
+        "arbustos secos",
+        "ni una brizna",
+        "arañas en los pozos",
+        "polvo rojo"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_jungle"
+      ],
+      "notes": [
+        "demasiado verde",
+        "lianas sin fin",
+        "loros chillando",
+        "granos de cacao",
+        "¿un templo?",
+        "perdí el sol",
+        "calor y humedad",
+        "falta un machete",
+        "sandías silvestres",
+        "¿ocelotes?",
+        "árboles enormes",
+        "bambú, ¿pandas?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks"
+      ],
+      "notes": [
+        "cegado por la nieve",
+        "llevar pieles",
+        "picos de hielo",
+        "todo congelado",
+        "osos polares",
+        "¿errantes?",
+        "dedos entumecidos",
+        "blanco sin fin",
+        "escarcha a mediodía",
+        "¿un iglú?",
+        "ventisqueros hondos",
+        "sin fuego no dormir"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_taiga"
+      ],
+      "notes": [
+        "pinos oscuros",
+        "zorros",
+        "bayas dulces",
+        "aullidos de noche",
+        "musgo y piedra",
+        "huele a resina",
+        "setas",
+        "¿una cabaña?",
+        "agujas en el suelo",
+        "helechos grandes",
+        "abetos altos",
+        "sendero de musgo"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_mountain"
+      ],
+      "notes": [
+        "aire fino",
+        "cabras en las rocas",
+        "línea de nieve",
+        "subida empinada",
+        "desprendimientos",
+        "vista desde la cima",
+        "¿esmeraldas?",
+        "hielo en el camino",
+        "imposible cruzar",
+        "¿un paso?",
+        "nubes debajo",
+        "pasto de altura"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_savanna"
+      ],
+      "notes": [
+        "llano y dorado",
+        "sombra de acacia",
+        "caballos salvajes",
+        "¿llamas?",
+        "hierba seca",
+        "se ve lejos",
+        "tormentas al oeste",
+        "una meseta",
+        "polvo tibio",
+        "¿aldea de acacia?",
+        "sol todo el día",
+        "hierba alta y amarilla"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:dark_forest"
+      ],
+      "notes": [
+        "demasiado oscuro",
+        "árboles gigantes",
+        "monstruos de día",
+        "¿casa al fondo?",
+        "sin sol",
+        "hongos enormes",
+        "seguir el sendero",
+        "antorchas, ya",
+        "ruidos en la sombra",
+        "copas espesas",
+        "aquí uno se pierde",
+        "tronco tras tronco"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_forest"
+      ],
+      "notes": [
+        "abedules blancos",
+        "dosel oscuro",
+        "se tropieza mucho",
+        "buena madera",
+        "roble y abedul",
+        "¿una mansión?",
+        "flores en cada claro",
+        "perdido entre árboles",
+        "caen manzanas",
+        "sombra densa",
+        "un claro",
+        "setas como casas"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow"
+      ],
+      "notes": [
+        "pradera abierta",
+        "se camina fácil",
+        "vacas pastando",
+        "girasoles al este",
+        "¿aldea cerca?",
+        "trigo silvestre",
+        "caballos",
+        "viento en la hierba",
+        "llano por leguas",
+        "tierra para cultivar",
+        "abejas en las flores",
+        "cielo enorme"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:crimson_forest"
+      ],
+      "notes": [
+        "bosque rojo",
+        "hoglins cerca",
+        "esporas al aire",
+        "enredaderas carmesí",
+        "cálido y rojo",
+        "lianas llorosas",
+        "piglins de caza",
+        "verrugas por hojas",
+        "luz de sangre",
+        "se ve mal",
+        "musgo rojo",
+        "calor de fragua"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:warped_forest"
+      ],
+      "notes": [
+        "bosque azul",
+        "aquí hay endermans",
+        "calma extraña",
+        "hongos deformes",
+        "brillo turquesa",
+        "sin hoglins",
+        "lianas retorcidas",
+        "silencio raro",
+        "luces de hongo",
+        "parece frío",
+        "aquí nadie caza",
+        "bruma azulada"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:soul_sand_valley"
+      ],
+      "notes": [
+        "se avanza mal",
+        "fuego azul",
+        "huesos enormes",
+        "esqueletos",
+        "gimen las almas",
+        "la arena atrapa",
+        "fósiles",
+        "ghasts cerca",
+        "el viento aúlla",
+        "polvo gris",
+        "no quedarse",
+        "luz azul y fría"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:basalt_deltas"
+      ],
+      "notes": [
+        "pilares negros",
+        "cubos de magma",
+        "cae ceniza",
+        "rocas afiladas",
+        "trepar o arder",
+        "gris y lúgubre",
+        "escalones de basalto",
+        "charcos de lava",
+        "no hay paso",
+        "humo espeso",
+        "tobillo torcido",
+        "el suelo cruje"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:nether_wastes"
+      ],
+      "notes": [
+        "llanura de roca roja",
+        "lagos de lava",
+        "¿piglins zombis?",
+        "todo es rojo",
+        "el suelo quema",
+        "un ghast lejano",
+        "valles rojos",
+        "cuarzo en la roca",
+        "rojo sin fin",
+        "viento cálido",
+        "¿dormir? jamás",
+        "techo bajo"
+      ]
+    }
+  ],
+  "dimensions": {
+    "minecraft:the_end": [
+      "nada debajo",
+      "silencio",
+      "vacío",
+      "figuras altas",
+      "cuidado con el borde",
+      "luz púrpura",
+      "sin suelo",
+      "ojos en la oscuridad",
+      "nadie pisó esto",
+      "lejos de todo",
+      "¿sin regreso?",
+      "¿las islas flotan?",
+      "piedra pálida",
+      "ni una brisa",
+      "no mirarlos",
+      "torres a lo lejos",
+      "piedras en el aire",
+      "las perlas no llegan",
+      "casi me caigo",
+      "ni día ni noche",
+      "el cielo del dragón",
+      "llevar bloques",
+      "como flotar",
+      "fin del mapa",
+      "frío y quieto",
+      "alas negras",
+      "bosque de coros",
+      "agujas de ciudad",
+      "¿un barco amarrado?",
+      "¿shulkers?",
+      "torres de púrpura",
+      "¿alas a bordo?",
+      "¿portal de vuelta?",
+      "¿dragón muerto?",
+      "piedra del End gris",
+      "fruta agria",
+      "islas sin cuento"
+    ],
+    "minecraft:the_nether": [
+      "demasiado calor",
+      "ceniza",
+      "huele a azufre",
+      "sin agua",
+      "¿lava?",
+      "se oyen ghasts",
+      "bruma roja",
+      "no demorarse",
+      "fuego por todas partes",
+      "nadie vino antes",
+      "huir de aquí",
+      "el suelo zumba",
+      "botas humeando",
+      "ni rastro de cielo",
+      "gotea fuego del techo",
+      "piglins locos por oro",
+      "sin puentes",
+      "luz en el techo",
+      "¿muro de fortaleza?",
+      "algo chilla",
+      "viento ardiente",
+      "no quitarse el oro",
+      "mar de lava abajo",
+      "ojos irritados",
+      "esqueletos negros",
+      "imposible dormir"
+    ]
+  },
+  "near": {
+    "death": [
+      "morí cerca de aquí",
+      "¿mis cosas?",
+      "mal recuerdo",
+      "nunca más",
+      "volví de milagro",
+      "perdí el morral",
+      "lugar maldito",
+      "aquí caí",
+      "una tumba cerca",
+      "ir armado",
+      "demasiado deprisa",
+      "rezar antes"
+    ],
+    "rumor": [
+      "dicen que hay oro",
+      "un cuento me trajo",
+      "solo un rumor",
+      "preguntar al mercader",
+      "vale la pena mirar",
+      "oído en la taberna",
+      "eso dicen",
+      "quién sabe",
+      "cuento de marinero",
+      "encontrar el sitio",
+      "un borracho lo juró",
+      "buscar en el círculo"
+    ],
+    "structure": [
+      "muros delante",
+      "obra de alguien",
+      "tejados a la vista",
+      "mampostería",
+      "hecho a mano",
+      "¿torres, quizá?",
+      "un camino lleva allí",
+      "¿quién vive aquí?",
+      "piedras puestas",
+      "piedras viejas",
+      "¿luz dentro?",
+      "¿puertas cerradas?"
+    ]
+  },
+  "notes": [
+    "aún no he estado",
+    "¿agua?",
+    "ruidoso",
+    "sin cartografiar",
+    "nada a la vista",
+    "viento del oeste",
+    "humo al norte",
+    "huellas viejas",
+    "rodear",
+    "demasiado tranquilo",
+    "sin caminos",
+    "perdí el rastro",
+    "frío de noche",
+    "¿empinado?",
+    "¿pantano?",
+    "una aldea, quizá",
+    "oí campanas",
+    "mal terreno",
+    "niebla",
+    "alguien acampó aquí",
+    "revisar luego",
+    "antes, un camino",
+    "seco",
+    "¿lobos?",
+    "lejos",
+    "lluvia todo el día",
+    "sin puente",
+    "en ningún mapa",
+    "volver atrás",
+    "¿mar más allá?",
+    "ruinas, dijo un mercader",
+    "aves en círculo",
+    "aquí no hay nada",
+    "preguntar a la gente",
+    "¿dos días a pie?",
+    "aquí acaba el mapa",
+    "en blanco",
+    "buena agua al este",
+    "el largo rodeo",
+    "tormenta al anochecer",
+    "encontré una moneda",
+    "llevar cuerda",
+    "huellas de ovejas",
+    "sin leña",
+    "un farol a lo lejos",
+    "eco",
+    "piedras raras",
+    "¿colinas?",
+    "¿quién hizo ese fuego?",
+    "huellas ajenas",
+    "la antorcha se apagó",
+    "¿la brújula gira?",
+    "suena a río",
+    "nubes bajas",
+    "se acabó el pan",
+    "¿atajo? no",
+    "un pozo viejo",
+    "seguir el arroyo",
+    "no merece la pena",
+    "¿una cueva?",
+    "muchas abejas",
+    "ojo, precipicio",
+    "aquí crecen hierbas",
+    "el bosque clarea",
+    "dormí mal",
+    "huele a lluvia",
+    "alguien miraba",
+    "todo anegado",
+    "¿por la cresta?",
+    "contar los pasos",
+    "se acaba la tinta",
+    "a pie no",
+    "luces de noche",
+    "buenos pastos",
+    "quizá mañana",
+    "oí un cuerno",
+    "el sendero se parte",
+    "guiarse por estrellas",
+    "¿ladran perros?",
+    "solo de oídas",
+    "volver en primavera",
+    "sin prisa"
+  ]
+}

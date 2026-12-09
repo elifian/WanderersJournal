@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "wanderers_journal:item/journal_compass",
+      "predicate": {
+        "wanderers_journal:compass": 1
+      }
+    },
+    {
+      "model": "wanderers_journal:item/journal_open",
+      "predicate": {
+        "wanderers_journal:open": 1
+      }
+    },
+    {
+      "model": "wanderers_journal:item/journal_open_compass",
+      "predicate": {
+        "wanderers_journal:compass": 1,
+        "wanderers_journal:open": 1
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "wanderers_journal:item/journal"
+  }
+}

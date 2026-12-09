@@ -1,0 +1,347 @@
+[
+  {
+    "biomes": [
+      "minecraft:bamboo_jungle"
+    ],
+    "tile": "wanderers_journal:bamboo_jungle"
+  },
+  {
+    "biomes": [
+      "minecraft:basalt_deltas"
+    ],
+    "tile": "wanderers_journal:basalt_deltas"
+  },
+  {
+    "biomes": [
+      "minecraft:birch_forest"
+    ],
+    "tile": "wanderers_journal:birch"
+  },
+  {
+    "biomes": [
+      "minecraft:eroded_badlands"
+    ],
+    "tile": "wanderers_journal:bryce"
+  },
+  {
+    "biomes": [
+      "minecraft:cherry_grove"
+    ],
+    "tile": "wanderers_journal:cherry_grove"
+  },
+  {
+    "biomes": [
+      "minecraft:cold_ocean"
+    ],
+    "tile": "wanderers_journal:cold_ocean"
+  },
+  {
+    "biomes": [
+      "minecraft:dark_forest"
+    ],
+    "tile": "wanderers_journal:dark_forest"
+  },
+  {
+    "biomes": [
+      "minecraft:deep_frozen_ocean",
+      "minecraft:frozen_ocean"
+    ],
+    "tile": "wanderers_journal:deep_frozen_ocean"
+  },
+  {
+    "biomes": [
+      "minecraft:deep_cold_ocean",
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:deep_ocean"
+    ],
+    "tile": "wanderers_journal:deep_ocean"
+  },
+  {
+    "biomes": [
+      "minecraft:desert"
+    ],
+    "tile": "wanderers_journal:desert"
+  },
+  {
+    "biomes": [
+      "minecraft:end_barrens",
+      "minecraft:end_midlands",
+      "minecraft:small_end_islands",
+      "minecraft:the_end"
+    ],
+    "tile": "wanderers_journal:end_island"
+  },
+  {
+    "biomes": [
+      "minecraft:end_highlands"
+    ],
+    "tile": "wanderers_journal:end_island_plants"
+  },
+  {
+    "biomes": [
+      "minecraft:the_void"
+    ],
+    "tile": "wanderers_journal:end_void"
+  },
+  {
+    "biomes": [
+      "minecraft:forest"
+    ],
+    "hills": "wanderers_journal:forest_hills",
+    "peaks": "wanderers_journal:mountains",
+    "tile": "wanderers_journal:forest"
+  },
+  {
+    "biomes": [
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "tile": "wanderers_journal:gravelly_hills"
+  },
+  {
+    "biomes": [
+      "minecraft:windswept_hills"
+    ],
+    "tile": "wanderers_journal:hills"
+  },
+  {
+    "biomes": [
+      "minecraft:frozen_river"
+    ],
+    "tile": "wanderers_journal:ice"
+  },
+  {
+    "biomes": [
+      "minecraft:ice_spikes"
+    ],
+    "tile": "wanderers_journal:ice_spikes"
+  },
+  {
+    "biomes": [
+      "minecraft:jungle"
+    ],
+    "tile": "wanderers_journal:jungle"
+  },
+  {
+    "biomes": [
+      "minecraft:sparse_jungle"
+    ],
+    "hills": "wanderers_journal:jungle_edge_hills",
+    "peaks": "wanderers_journal:mountains",
+    "tile": "wanderers_journal:jungle_edge"
+  },
+  {
+    "biomes": [
+      "minecraft:mangrove_swamp"
+    ],
+    "tile": "wanderers_journal:mangrove"
+  },
+  {
+    "biomes": [
+      "minecraft:old_growth_spruce_taiga"
+    ],
+    "hills": "wanderers_journal:mega_spruce_hills",
+    "peaks": "wanderers_journal:mountains",
+    "tile": "wanderers_journal:mega_spruce"
+  },
+  {
+    "biomes": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "hills": "wanderers_journal:mega_taiga_hills",
+    "peaks": "wanderers_journal:mountains",
+    "tile": "wanderers_journal:mega_taiga"
+  },
+  {
+    "biomes": [
+      "minecraft:badlands"
+    ],
+    "tile": "wanderers_journal:mesa"
+  },
+  {
+    "biomes": [
+      "minecraft:stony_peaks"
+    ],
+    "tile": "wanderers_journal:mountains_naked"
+  },
+  {
+    "biomes": [
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_slopes"
+    ],
+    "tile": "wanderers_journal:mountains_snow_caps"
+  },
+  {
+    "biomes": [
+      "minecraft:mushroom_fields"
+    ],
+    "tile": "wanderers_journal:mushroom"
+  },
+  {
+    "biomes": [
+      "minecraft:crimson_forest"
+    ],
+    "tile": "wanderers_journal:nether_crimson_forest"
+  },
+  {
+    "biomes": [
+      "minecraft:soul_sand_valley"
+    ],
+    "tile": "wanderers_journal:nether_soul_sand_valley"
+  },
+  {
+    "biomes": [
+      "minecraft:warped_forest"
+    ],
+    "tile": "wanderers_journal:nether_warped_forest"
+  },
+  {
+    "biomes": [
+      "minecraft:nether_wastes"
+    ],
+    "tile": "wanderers_journal:nether_wastes"
+  },
+  {
+    "biomes": [
+      "minecraft:flower_forest"
+    ],
+    "hills": "wanderers_journal:ow_flower_forest_hills",
+    "peaks": "wanderers_journal:mountains",
+    "tile": "wanderers_journal:ow_flower_forest"
+  },
+  {
+    "biomes": [
+      "minecraft:grove"
+    ],
+    "hills": "wanderers_journal:ow_grove_slope",
+    "tile": "wanderers_journal:ow_grove"
+  },
+  {
+    "biomes": [
+      "minecraft:lukewarm_ocean"
+    ],
+    "tile": "wanderers_journal:ow_lukewarm_ocean"
+  },
+  {
+    "biomes": [
+      "minecraft:river"
+    ],
+    "tile": "wanderers_journal:ow_river"
+  },
+  {
+    "biomes": [
+      "minecraft:warm_ocean"
+    ],
+    "tile": "wanderers_journal:ow_warm_ocean"
+  },
+  {
+    "biomes": [
+      "minecraft:windswept_forest"
+    ],
+    "tile": "wanderers_journal:ow_windswept_forest"
+  },
+  {
+    "biomes": [
+      "minecraft:windswept_savanna"
+    ],
+    "tile": "wanderers_journal:ow_windswept_savanna"
+  },
+  {
+    "biomes": [
+      "minecraft:taiga"
+    ],
+    "tile": "wanderers_journal:pines"
+  },
+  {
+    "biomes": [
+      "minecraft:plains"
+    ],
+    "hills": "wanderers_journal:hills",
+    "peaks": "wanderers_journal:mountains_naked",
+    "tile": "wanderers_journal:plains"
+  },
+  {
+    "biomes": [
+      "minecraft:meadow"
+    ],
+    "hills": "wanderers_journal:hills",
+    "peaks": "wanderers_journal:mountains",
+    "tile": "wanderers_journal:plains"
+  },
+  {
+    "biomes": [
+      "minecraft:wooded_badlands"
+    ],
+    "tile": "wanderers_journal:plateau_mesa_trees"
+  },
+  {
+    "biomes": [
+      "minecraft:stony_shore"
+    ],
+    "tile": "wanderers_journal:rock_shore"
+  },
+  {
+    "biomes": [
+      "minecraft:savanna"
+    ],
+    "tile": "wanderers_journal:savanna"
+  },
+  {
+    "biomes": [
+      "minecraft:savanna_plateau"
+    ],
+    "tile": "wanderers_journal:savanna_cliffs"
+  },
+  {
+    "biomes": [
+      "minecraft:beach"
+    ],
+    "tile": "wanderers_journal:shore"
+  },
+  {
+    "biomes": [
+      "minecraft:snowy_plains"
+    ],
+    "hills": "wanderers_journal:snow_hills",
+    "peaks": "wanderers_journal:mountains_snow_caps",
+    "tile": "wanderers_journal:snow"
+  },
+  {
+    "biomes": [
+      "minecraft:snowy_taiga"
+    ],
+    "tile": "wanderers_journal:snow_pines"
+  },
+  {
+    "biomes": [
+      "minecraft:snowy_beach"
+    ],
+    "tile": "wanderers_journal:snowy_beach"
+  },
+  {
+    "biomes": [
+      "minecraft:sunflower_plains"
+    ],
+    "tile": "wanderers_journal:sunflowers"
+  },
+  {
+    "biomes": [
+      "minecraft:swamp"
+    ],
+    "tile": "wanderers_journal:swamp"
+  },
+  {
+    "biomes": [
+      "minecraft:old_growth_birch_forest"
+    ],
+    "hills": "wanderers_journal:tall_birch_hills",
+    "peaks": "wanderers_journal:mountains",
+    "tile": "wanderers_journal:tall_birch"
+  },
+  {
+    "biomes": [
+      "minecraft:ocean"
+    ],
+    "tile": "wanderers_journal:water"
+  }
+]

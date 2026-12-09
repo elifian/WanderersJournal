@@ -1,0 +1,19 @@
+{
+  "expires": 20,
+  "label": "rumor.wanderers_journal.village",
+  "max_distance": 3072,
+  "min_distance": 256,
+  "radius": 160,
+  "source": "rumor.wanderers_journal.village.source",
+  "target": {
+    "type": "structure",
+    "id": "#minecraft:village"
+  },
+  "triggers": [
+    {
+      "type": "villager_trade",
+      "chance": 0.3,
+      "entity": "minecraft:wandering_trader"
+    }
+  ]
+}

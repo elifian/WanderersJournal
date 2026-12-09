@@ -1,0 +1,14 @@
+{
+  "stitch": {
+    "wanderers_journal:ice_spikes": "both",
+    "wanderers_journal:snow": "both",
+    "wanderers_journal:snow_hills": "both",
+    "wanderers_journal:snow_pines": "both",
+    "wanderers_journal:snow_pines_hills": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ice_noborder.png"
+    }
+  ]
+}

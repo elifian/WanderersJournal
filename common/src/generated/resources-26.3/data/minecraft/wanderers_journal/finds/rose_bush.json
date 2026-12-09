@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    "minecraft:rose_bush"
+  ],
+  "description": "find.minecraft.rose_bush.description",
+  "kind": "wanderers_journal:plants",
+  "picture": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "state": "minecraft:grass_block"
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "state": "minecraft:rose_bush"
+    },
+    {
+      "pos": [
+        0,
+        2,
+        0
+      ],
+      "state": {
+        "id": "minecraft:rose_bush",
+        "properties": {
+          "half": "upper"
+        }
+      }
+    }
+  ]
+}

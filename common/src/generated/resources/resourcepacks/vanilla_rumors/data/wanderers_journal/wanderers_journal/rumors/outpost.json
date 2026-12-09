@@ -1,0 +1,23 @@
+{
+  "expires": 20,
+  "label": "rumor.wanderers_journal.outpost",
+  "max_distance": 4096,
+  "min_distance": 384,
+  "radius": 192,
+  "source": "rumor.wanderers_journal.outpost.source",
+  "target": {
+    "type": "structure",
+    "id": "minecraft:pillager_outpost"
+  },
+  "triggers": [
+    {
+      "type": "villager_trade",
+      "chance": 0.2,
+      "profession": "minecraft:cartographer"
+    },
+    {
+      "type": "advancement",
+      "id": "minecraft:adventure/voluntary_exile"
+    }
+  ]
+}

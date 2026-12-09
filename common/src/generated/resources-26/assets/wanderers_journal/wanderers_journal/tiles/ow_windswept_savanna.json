@@ -1,0 +1,13 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/ow_windswept_savanna.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/ow_windswept_savanna2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/ow_windswept_savanna3.png"
+    }
+  ]
+}

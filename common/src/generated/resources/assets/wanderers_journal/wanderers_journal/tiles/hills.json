@@ -1,0 +1,11 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/hills.png",
+      "weight": 3
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/hills_bushes.png"
+    }
+  ]
+}

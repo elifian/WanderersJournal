@@ -1,0 +1,29 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_dark_hive": "both",
+    "wanderers_journal:astral_dead_coral_reef": "both",
+    "wanderers_journal:astral_electric_swamp": "both",
+    "wanderers_journal:astral_fiery_forest": "both",
+    "wanderers_journal:astral_frozen_postrum_reef": "both",
+    "wanderers_journal:astral_lunar_canyon": "both",
+    "wanderers_journal:astral_sick_woods": "both",
+    "wanderers_journal:astral_sludgy_wasteland": "both",
+    "wanderers_journal:astral_soul_fiery_forest": "both",
+    "wanderers_journal:astral_synapse": "both",
+    "wanderers_journal:astral_void_postrum_reef": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/astral_badlands/astral_astral_badlands.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/astral_badlands/astral_astral_badlands2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/astral_badlands/astral_astral_badlands3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/astral_badlands/astral_astral_badlands4.png"
+    }
+  ]
+}

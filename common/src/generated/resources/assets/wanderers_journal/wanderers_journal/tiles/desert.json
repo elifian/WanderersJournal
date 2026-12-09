@@ -1,0 +1,27 @@
+{
+  "stitch": {
+    "wanderers_journal:bryce": "both",
+    "wanderers_journal:mesa": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand2.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand3.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand_bushes.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/cacti.png"
+    }
+  ]
+}

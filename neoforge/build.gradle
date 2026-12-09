@@ -1,0 +1,70 @@
+apply plugin: 'net.neoforged.moddev'
+
+def mc = project.minecraft_version
+
+neoForge {
+    version = project.neoforge_version
+    if (project.hasProperty('parchment_mappings_version')) {
+        parchment {
+            minecraftVersion = project.parchment_minecraft_version
+            mappingsVersion = project.parchment_mappings_version
+        }
+    }
+    runs {
+        client {
+            client()
+            gameDirectory = rootProject.file("run/neoforge-${mc}")
+            if (project.hasProperty('quickPlay')) {
+                programArguments.addAll('--quickPlaySingleplayer', project.quickPlay)
+            }
+        }
+        server {
+            server()
+            gameDirectory = rootProject.file("run/neoforge-server-${mc}")
+        }
+        data {
+            if (mc.startsWith('1.')) data() else clientData()
+            gameDirectory = rootProject.file("run/neoforge-data-${mc}")
+            programArguments.addAll('--mod', 'wanderers_journal', '--all', '--output', rootProject.generatedResources(project).absolutePath, '--existing', rootProject.file('common/src/main/resources').absolutePath)
+        }
+    }
+    mods {
+        wanderers_journal {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies {
+    compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:${project.mixinextras_version}"))
+}
+
+tasks.named('jar', Jar) {
+    destinationDirectory = shippedLibs
+    from(rootProject.files('LICENSE', 'CREDITS.md')) {
+        into 'META-INF'
+    }
+}
+
+processResources {
+    def replacements = [
+            version: project.version,
+            mod_id: project.mod_id,
+            mod_name: project.mod_name,
+            mod_author: project.mod_author,
+            mod_description: project.mod_description,
+            mod_license: project.mod_license,
+            minecraft_version_range: project.minecraft_version_range,
+            loader_version_range: project.neoforge_loader_version_range,
+            // FML on 26.x deprecates logoFile and shows a warning screen for it; the square icon goes to iconFile there.
+            logo_property: mc.startsWith('1.') ? 'logoFile' : 'iconFile'
+    ]
+    inputs.properties replacements
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand replacements
+    }
+}
+
+tasks.matching { it.name == 'createMinecraftArtifacts' }.configureEach {
+    dependsOn 'nexaMain'
+}

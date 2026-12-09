@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": {
+      "translate": "pack.wanderers_journal.vanilla_rumors.description",
+      "fallback": "Rumours of vanilla places from Wanderer's Journal"
+    },
+    "pack_format": 48
+  }
+}

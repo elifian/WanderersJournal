@@ -1,0 +1,26 @@
+[
+  {
+    "biomes": [
+      "thaumaturge:eldritch"
+    ],
+    "tile": "wanderers_journal:beyond_eldritch"
+  },
+  {
+    "biomes": [
+      "thaumaturge:eerie"
+    ],
+    "tile": "wanderers_journal:eerie"
+  },
+  {
+    "biomes": [
+      "thaumaturge:magical_forest"
+    ],
+    "tile": "wanderers_journal:magical_forest"
+  },
+  {
+    "biomes": [
+      "thaumaturge:tainted_lands"
+    ],
+    "tile": "wanderers_journal:tainted_lands"
+  }
+]

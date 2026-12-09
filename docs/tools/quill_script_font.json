@@ -1,0 +1,203 @@
+{
+  "name": "quill_script",
+  "fonts": {
+    "marck": {
+      "file": "MarckScript-Regular.ttf",
+      "url": "https://github.com/google/fonts/raw/main/ofl/marckscript/MarckScript-Regular.ttf"
+    }
+  },
+  "font": "marck",
+  "size": 19,
+  "supersample": 8,
+  "threshold": 80,
+  "texels": 2,
+  "height": 28,
+  "ascent": 20,
+  "cell_width": 32,
+  "columns": 16,
+  "space_advance": 3,
+  "accent_gap": 1,
+  "dotless": "ij",
+  "accents": {
+    "grave": [
+      "#.",
+      ".#"
+    ],
+    "acute": [
+      ".#",
+      "#."
+    ],
+    "circumflex": [
+      ".#.",
+      "#.#"
+    ],
+    "tilde": [
+      ".##.#",
+      "#.##."
+    ],
+    "macron": [
+      "###"
+    ],
+    "breve": [
+      "#..#",
+      ".##."
+    ],
+    "dot": [
+      "#"
+    ],
+    "diaeresis": [
+      "#.#"
+    ],
+    "ring": [
+      "##",
+      "##"
+    ],
+    "double_acute": [
+      ".#..#",
+      "#..#."
+    ],
+    "caron": [
+      "#.#",
+      ".#."
+    ]
+  },
+  "scripts": [
+    {
+      "name": "latin",
+      "ranges": [
+        "U+0021-007E"
+      ],
+      "overrides": {
+        ",": {
+          "top": 18,
+          "rows": [
+            ".##",
+            ".##",
+            "..#",
+            ".#.",
+            "#.."
+          ]
+        },
+        ";": {
+          "top": 11,
+          "rows": [
+            ".##",
+            ".##",
+            "...",
+            "...",
+            "...",
+            "...",
+            "...",
+            ".##",
+            ".##",
+            "..#",
+            ".#.",
+            "#.."
+          ]
+        },
+        "\"": {
+          "top": 4,
+          "rows": [
+            "##.##",
+            "##.##",
+            ".#..#",
+            "#..#."
+          ]
+        },
+        "'": {
+          "top": 4,
+          "rows": [
+            "##",
+            "##",
+            ".#",
+            "#."
+          ]
+        }
+      }
+    },
+    {
+      "name": "cyrillic",
+      "chars": [
+        "U+0410-044F",
+        "Ёё№ЂЃЄЅІЇЈЉЊЋЌЎЏђѓєѕіїјљњћќўџҐґ"
+      ],
+      "compose": [
+        {
+          "chars": "ЃЌѓќ",
+          "accent": "acute"
+        },
+        {
+          "chars": "Її",
+          "accent": "diaeresis"
+        },
+        {
+          "chars": "Ўў",
+          "accent": "breve"
+        }
+      ]
+    },
+    {
+      "name": "latin_ext",
+      "chars": [
+        "«»",
+        "U+00C0-00D6",
+        "U+00D8-00F6",
+        "U+00F8-017F",
+        "ȘșẀẁẂẃẄẅỲỳ¡¿‘’‚“”„…€°·"
+      ],
+      "exclude": "ĲŊŋſ",
+      "compose": [
+        {
+          "char": "ı",
+          "base": "i"
+        },
+        {
+          "chars": "ÀÈÌÒÙàèìòùẀẁỲỳ",
+          "accent": "grave"
+        },
+        {
+          "chars": "ÁÉÍÓÚÝáéíóúýĆćĹŃńŔŕŚśŹźẂẃ",
+          "accent": "acute"
+        },
+        {
+          "chars": "ÂÊÎÔÛâêîôûĈĉĜĝĤĴĵŜŝŴŵŶŷ",
+          "accent": "circumflex"
+        },
+        {
+          "chars": "ÃÑÕãñõĨĩŨũ",
+          "accent": "tilde"
+        },
+        {
+          "chars": "ÄËÏÖÜäëïöüÿŸẄẅ",
+          "accent": "diaeresis"
+        },
+        {
+          "chars": "ÅåŮů",
+          "accent": "ring"
+        },
+        {
+          "chars": "ĀāĒēĪīŌōŪū",
+          "accent": "macron"
+        },
+        {
+          "chars": "ĂăĔĕĞğĬĭŎŏŬŭ",
+          "accent": "breve"
+        },
+        {
+          "chars": "ĊċĖėĠġİŻż",
+          "accent": "dot"
+        },
+        {
+          "chars": "ČčĎĚěŇňŘřŠšŤŽž",
+          "accent": "caron"
+        },
+        {
+          "chars": "ŐőŰű",
+          "accent": "double_acute"
+        }
+      ],
+      "height": 30,
+      "ascent": 22
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "groups": [
+    "wanderers_journal:sift"
+  ],
+  "stitch": {
+    "#wanderers_journal:sift": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/corrupted/sift_corrupted.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/corrupted/sift_corrupted2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/corrupted/sift_corrupted3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/corrupted/sift_corrupted4.png"
+    }
+  ]
+}

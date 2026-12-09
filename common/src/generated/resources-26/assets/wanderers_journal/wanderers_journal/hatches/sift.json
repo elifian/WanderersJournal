@@ -1,0 +1,8 @@
+{
+  "dimensions": [
+    "the_sift:the_sift"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/sift/ichor.png"
+  ]
+}

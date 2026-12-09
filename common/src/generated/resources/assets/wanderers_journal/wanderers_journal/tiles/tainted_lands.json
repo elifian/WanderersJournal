@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/tainted_lands/tainted_lands.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/tainted_lands/tainted_lands2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/tainted_lands/tainted_lands3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/tainted_lands/tainted_lands4.png"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/taiga/pines_hills.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/taiga/pines_hills2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/taiga/pines_hills3.png"
+    }
+  ]
+}

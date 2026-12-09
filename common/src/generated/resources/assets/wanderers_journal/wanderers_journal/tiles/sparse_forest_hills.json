@@ -1,0 +1,20 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/forest_sparse_hills.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/forest_sparse_hills2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/forest_sparse_hills3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/hills.png",
+      "weight": 2
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/hills_bushes.png"
+    }
+  ]
+}

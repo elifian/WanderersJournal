@@ -1,0 +1,73 @@
+[
+  {
+    "pieces": [
+      "minecraft:nemt"
+    ],
+    "priority": 160,
+    "tile": "wanderers_journal:nether_throne"
+  },
+  {
+    "pieces": [
+      "minecraft:nesr"
+    ],
+    "priority": 150,
+    "tile": "wanderers_journal:nether_tower"
+  },
+  {
+    "pieces": [
+      "minecraft:necsr"
+    ],
+    "priority": 150,
+    "tile": "wanderers_journal:nether_fort_stairs"
+  },
+  {
+    "pieces": [
+      "minecraft:nerc"
+    ],
+    "priority": 140,
+    "tile": "wanderers_journal:nether_bridge_gate"
+  },
+  {
+    "pieces": [
+      "minecraft:nectb",
+      "minecraft:nesclt",
+      "minecraft:nesc",
+      "minecraft:nescrt",
+      "minecraft:nestart"
+    ],
+    "priority": 130,
+    "tile": "wanderers_journal:nether_wall"
+  },
+  {
+    "pieces": [
+      "minecraft:nece"
+    ],
+    "priority": 130,
+    "tile": "wanderers_journal:nether_hall"
+  },
+  {
+    "pieces": [
+      "minecraft:nebcr"
+    ],
+    "priority": 120,
+    "tile": "wanderers_journal:nether_bridge"
+  },
+  {
+    "pieces": [
+      "minecraft:nebef"
+    ],
+    "priority": 110,
+    "span": true,
+    "tile_x": "wanderers_journal:nether_bridge_end_x",
+    "tile_z": "wanderers_journal:nether_bridge_end_z"
+  },
+  {
+    "pieces": [
+      "minecraft:nebs"
+    ],
+    "priority": 100,
+    "span": true,
+    "tile_x": "wanderers_journal:nether_bridge_x",
+    "tile_z": "wanderers_journal:nether_bridge_z"
+  }
+]

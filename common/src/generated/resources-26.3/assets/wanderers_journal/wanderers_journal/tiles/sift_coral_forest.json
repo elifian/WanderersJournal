@@ -1,0 +1,22 @@
+{
+  "groups": [
+    "wanderers_journal:sift"
+  ],
+  "stitch": {
+    "#wanderers_journal:sift": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/coral_forest/sift_coral_forest.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/coral_forest/sift_coral_forest2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/coral_forest/sift_coral_forest3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/sift/coral_forest/sift_coral_forest4.png"
+    }
+  ]
+}

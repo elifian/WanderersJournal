@@ -1,0 +1,13 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/desert/sand_bushes.png"
+    }
+  ]
+}

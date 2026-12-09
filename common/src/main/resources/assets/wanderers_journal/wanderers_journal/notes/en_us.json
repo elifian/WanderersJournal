@@ -1,0 +1,615 @@
+{
+  "biomes": [
+    {
+      "match": [
+        "minecraft:mushroom_fields"
+      ],
+      "notes": [
+        "giant mushrooms",
+        "red cows?",
+        "no monsters here",
+        "spongy ground",
+        "grey grass",
+        "safe to sleep",
+        "odd island",
+        "smells earthy",
+        "soup for days",
+        "spores",
+        "no trees at all",
+        "stems like towers"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:cherry_grove"
+      ],
+      "notes": [
+        "pink petals",
+        "cherry trees",
+        "blossom everywhere",
+        "quiet and pink",
+        "petals in my hair",
+        "bees humming",
+        "like a dream",
+        "pink to the ridge",
+        "soft ground",
+        "a fine spot",
+        "sweet air",
+        "petals on the water"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_ocean"
+      ],
+      "notes": [
+        "open water",
+        "no land in sight",
+        "need a boat",
+        "waves all day",
+        "salt wind",
+        "deep, dark below",
+        "an island?",
+        "drowned below",
+        "fish jumping",
+        "a temple below?",
+        "shipwreck?",
+        "the sea goes on"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_beach"
+      ],
+      "notes": [
+        "sand and shells",
+        "good landing",
+        "tide coming in",
+        "turtles nest here",
+        "driftwood",
+        "wet boots",
+        "tracks washed away",
+        "calm bay",
+        "a buried chest?",
+        "salt on everything",
+        "low tide at dusk",
+        "gulls, loud"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_river"
+      ],
+      "notes": [
+        "ford upstream?",
+        "fast current",
+        "fresh water",
+        "follow it down",
+        "can't wade it",
+        "reeds",
+        "fish here",
+        "cold water",
+        "bends east",
+        "clay on the banks",
+        "sugar cane",
+        "stepping stones?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "notes": [
+        "mud to the knees",
+        "midges",
+        "a witch's hut?",
+        "slimes at night",
+        "bad water",
+        "frogs everywhere",
+        "roots everywhere",
+        "smells rotten",
+        "wet ground",
+        "lily pads",
+        "vines on all",
+        "mangroves, thick"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:desert"
+      ],
+      "notes": [
+        "no shade",
+        "water's gone",
+        "sand in my boots",
+        "a pyramid?",
+        "cactus, careful",
+        "hot by day",
+        "a dry well",
+        "husks?",
+        "bones in sand",
+        "mirage?",
+        "the dunes shift",
+        "sandstone houses"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_badlands"
+      ],
+      "notes": [
+        "red earth",
+        "striped cliffs",
+        "gold in the hills?",
+        "an old mine",
+        "dry as bone",
+        "rails, rusted",
+        "clay of all colours",
+        "canyons",
+        "dead bushes",
+        "no grass at all",
+        "spiders in shafts",
+        "orange at sunset"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_jungle"
+      ],
+      "notes": [
+        "too green",
+        "vines, endless",
+        "parrots shrieking",
+        "cocoa beans",
+        "a temple?",
+        "lost the sun",
+        "hot and wet",
+        "need a blade",
+        "wild melons",
+        "ocelots?",
+        "huge trees",
+        "bamboo, pandas?"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks"
+      ],
+      "notes": [
+        "snow-blind",
+        "bring furs",
+        "ice spikes",
+        "frozen solid",
+        "polar bears",
+        "strays?",
+        "fingers numb",
+        "white for miles",
+        "frost at noon",
+        "an igloo?",
+        "deep drifts",
+        "no fire, no sleep"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_taiga"
+      ],
+      "notes": [
+        "dark pines",
+        "foxes",
+        "sweet berries",
+        "howling at night",
+        "moss and stone",
+        "smells of resin",
+        "mushrooms",
+        "a cabin?",
+        "needles underfoot",
+        "big ferns",
+        "tall spruce",
+        "wolf tracks"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_mountain"
+      ],
+      "notes": [
+        "thin air",
+        "goats on the cliffs",
+        "snow line",
+        "steep climb",
+        "rockfall",
+        "view from the top",
+        "emeralds?",
+        "ice on the path",
+        "no way over",
+        "a pass?",
+        "clouds below",
+        "high pasture"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_savanna"
+      ],
+      "notes": [
+        "flat and gold",
+        "acacia shade",
+        "wild horses",
+        "llamas?",
+        "dry grass",
+        "long views",
+        "storms to the west",
+        "a plateau",
+        "warm dust",
+        "acacia village?",
+        "sun all day",
+        "a lone tree"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:dark_forest"
+      ],
+      "notes": [
+        "dark at noon",
+        "can't see the sky",
+        "a mansion? not me",
+        "branches overlap",
+        "light barely falls",
+        "monsters by day?",
+        "bring a lantern",
+        "black and cramped",
+        "lost my bearing",
+        "creaks like a house",
+        "a thick thicket",
+        "rustling behind me"
+      ]
+    },
+    {
+      "match": [
+        "#minecraft:is_forest"
+      ],
+      "notes": [
+        "white birches",
+        "dark canopy",
+        "roots trip you",
+        "good timber",
+        "oak and birch",
+        "a mansion?",
+        "flowers all over",
+        "lost among trees",
+        "apples fell",
+        "deep shade",
+        "a clearing",
+        "huge mushrooms"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow"
+      ],
+      "notes": [
+        "open grass",
+        "easy walking",
+        "cows grazing",
+        "sunflowers east",
+        "a village near?",
+        "wild wheat",
+        "horses",
+        "wind in the grass",
+        "flat for miles",
+        "good for a farm",
+        "bees in flowers",
+        "grass to the hip"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:crimson_forest"
+      ],
+      "notes": [
+        "red forest",
+        "hoglins about",
+        "spores drifting",
+        "crimson vines",
+        "warm and red",
+        "weeping vines",
+        "piglins hunting",
+        "wart trees",
+        "blood-red light",
+        "hard to see",
+        "red moss underfoot",
+        "heat on my face"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:warped_forest"
+      ],
+      "notes": [
+        "blue forest",
+        "endermen here",
+        "calm, oddly",
+        "warped fungus",
+        "teal glow",
+        "no hoglins here",
+        "twisting vines",
+        "strange quiet",
+        "shroomlights",
+        "cold-looking",
+        "nobody hunts here",
+        "blue spores"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:soul_sand_valley"
+      ],
+      "notes": [
+        "slow going",
+        "blue fire",
+        "bones, huge",
+        "skeletons",
+        "souls wailing",
+        "sand pulls at feet",
+        "fossils",
+        "ghasts near",
+        "the wind moans",
+        "grey dust",
+        "don't stay",
+        "my feet sink"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:basalt_deltas"
+      ],
+      "notes": [
+        "black pillars",
+        "magma cubes",
+        "ash falling",
+        "sharp rocks",
+        "climb or burn",
+        "grey and grim",
+        "steps of basalt",
+        "lava pools",
+        "no path through",
+        "thick smoke",
+        "ankles twisted",
+        "ash in my teeth"
+      ]
+    },
+    {
+      "match": [
+        "minecraft:nether_wastes"
+      ],
+      "notes": [
+        "red rock, endless",
+        "netherrack all round",
+        "lava falls",
+        "piglins want gold",
+        "warm ground",
+        "bone-dry air",
+        "rock crumbles",
+        "a fortress, far",
+        "magma cubes bounce",
+        "wide and empty",
+        "smells of embers",
+        "fire and silence"
+      ]
+    }
+  ],
+  "dimensions": {
+    "minecraft:the_end": [
+      "nothing below",
+      "silence",
+      "void",
+      "tall shapes",
+      "mind the edge",
+      "purple light",
+      "no ground",
+      "eyes in the dark",
+      "not been here",
+      "far",
+      "no way back?",
+      "islands drift?",
+      "pale stone",
+      "no wind at all",
+      "don't look at them",
+      "towers far off",
+      "stone hangs in air",
+      "pearls won't land",
+      "fell? nearly",
+      "no day, no night",
+      "the dragon's sky",
+      "bring a block",
+      "floating, maybe",
+      "end of the map",
+      "cold and still",
+      "black wings above",
+      "chorus forest",
+      "city spires",
+      "a ship moored?",
+      "shulkers?",
+      "purpur towers",
+      "wings for sale?",
+      "a gateway home?",
+      "the dragon is dead?",
+      "dull end stone",
+      "sour fruit",
+      "islands, many"
+    ],
+    "minecraft:the_nether": [
+      "too hot",
+      "ash",
+      "smells of sulphur",
+      "no water",
+      "lava?",
+      "ghasts heard",
+      "red haze",
+      "do not linger",
+      "fire everywhere",
+      "not been here",
+      "go around",
+      "the ground hums",
+      "boots scorched",
+      "no sky at all",
+      "the roof drips fire",
+      "piglins, gold-mad",
+      "no bridges",
+      "glowstone above",
+      "a fortress wall?",
+      "something screams",
+      "hot wind",
+      "keep the gold on",
+      "lava sea below",
+      "eyes sting",
+      "black skeletons",
+      "no way to sleep"
+    ]
+  },
+  "near": {
+    "death": [
+      "died near here",
+      "my things?",
+      "bad memories",
+      "never again",
+      "came back, barely",
+      "left my pack",
+      "don't trust this",
+      "here I fell",
+      "grave nearby",
+      "go armed",
+      "too hasty",
+      "pray first"
+    ],
+    "rumor": [
+      "they say gold",
+      "a tale led here",
+      "rumour, nothing more",
+      "ask the trader",
+      "worth a look",
+      "heard in a tavern",
+      "or so they say",
+      "maybe, maybe not",
+      "a sailor's story",
+      "find the place",
+      "a drunk swore it",
+      "search the ring"
+    ],
+    "structure": [
+      "walls ahead",
+      "someone built this",
+      "roofs seen",
+      "stonework",
+      "built, not grown",
+      "towers, maybe",
+      "a path to it",
+      "who lives here?",
+      "stones laid",
+      "old masonry",
+      "lights inside?",
+      "doors, locked?"
+    ]
+  },
+  "notes": [
+    "not been here",
+    "water?",
+    "noisy",
+    "unmapped",
+    "nothing seen",
+    "wind from the west",
+    "smoke to the north",
+    "old tracks",
+    "go around",
+    "too quiet",
+    "no paths",
+    "lost the trail",
+    "cold at night",
+    "steep?",
+    "marsh?",
+    "a village, maybe",
+    "heard bells",
+    "bad footing",
+    "fog",
+    "someone camped here",
+    "check later",
+    "a road, once",
+    "dry",
+    "wolves?",
+    "far",
+    "rain all day",
+    "no bridge",
+    "on no chart",
+    "turn back",
+    "sea beyond?",
+    "ruins, a trader said",
+    "birds circling",
+    "here be nothing",
+    "ask the locals",
+    "two days' walk?",
+    "map ends here",
+    "blank, sadly",
+    "good water, east",
+    "the long way round",
+    "thunder at dusk",
+    "found a coin",
+    "bring rope",
+    "sheep tracks",
+    "no firewood",
+    "a lantern far off",
+    "echoes",
+    "odd stones",
+    "hills, perhaps",
+    "who lit that fire?",
+    "footprints, not mine",
+    "torch went out",
+    "compass spins?",
+    "sounds like a river",
+    "low cloud",
+    "ate the last bread",
+    "shortcut? no",
+    "an old well",
+    "follow the stream",
+    "not worth it",
+    "a cave mouth?",
+    "bees, lots",
+    "mind the drop",
+    "herbs grow here",
+    "trees thin out",
+    "slept badly",
+    "smells of rain",
+    "something watched",
+    "washed out",
+    "try the ridge",
+    "count the paces",
+    "ink ran out",
+    "not on foot",
+    "lights at night",
+    "good grazing",
+    "maybe tomorrow",
+    "heard a horn",
+    "the path splits",
+    "stars for a guide",
+    "dogs barking?",
+    "by hearsay only",
+    "back by spring",
+    "pace yourself",
+    "mud on the map",
+    "who drew this?",
+    "storm coming?",
+    "good place to rest?",
+    "no one answered",
+    "hoofprints, fresh"
+  ]
+}

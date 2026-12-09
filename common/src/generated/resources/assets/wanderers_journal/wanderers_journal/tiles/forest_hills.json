@@ -1,0 +1,13 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/forest_hills.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/forest_hills2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/forest_hills3.png"
+    }
+  ]
+}

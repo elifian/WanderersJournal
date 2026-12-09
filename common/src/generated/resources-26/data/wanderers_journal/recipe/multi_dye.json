@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:dyes",
+    "#c:dyes",
+    "#c:dyes",
+    "#c:dyes",
+    "#c:dyes",
+    "#c:dyes",
+    "#c:dyes",
+    "#c:dyes",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "wanderers_journal:multi_dye"
+  }
+}

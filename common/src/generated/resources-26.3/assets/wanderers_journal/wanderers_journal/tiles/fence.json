@@ -1,0 +1,10 @@
+{
+  "stitch": {
+    "wanderers_journal:house": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/structures/fence.png"
+    }
+  ]
+}

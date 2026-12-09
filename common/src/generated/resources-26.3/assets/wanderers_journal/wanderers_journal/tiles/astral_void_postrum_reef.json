@@ -1,0 +1,19 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_sludgy_wasteland": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/void_postrum_reef/astral_void_postrum_reef.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/void_postrum_reef/astral_void_postrum_reef2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/void_postrum_reef/astral_void_postrum_reef3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/void_postrum_reef/astral_void_postrum_reef4.png"
+    }
+  ]
+}

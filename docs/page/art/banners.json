@@ -1,0 +1,52 @@
+{
+  "sections": {
+    "en": {
+      "map": "The Map",
+      "markers": "Markers",
+      "bestiary": "The Bestiary",
+      "photos": "The Album",
+      "drawing": "Ink and Drawing",
+      "rumours": "Rumours",
+      "together": "Playing Together",
+      "install": "Installation",
+      "docs": "Documentation",
+      "compat": "Compatibility",
+      "license": "License",
+      "credits": "Credits",
+      "minimap": "The Minimap",
+      "scraps": "Map Scraps",
+      "settings": "Settings",
+      "translations": "Translations",
+      "roadmap": "Roadmap"
+    },
+    "ru": {
+      "map": "Карта",
+      "markers": "Метки",
+      "bestiary": "Бестиарий",
+      "photos": "Альбом",
+      "drawing": "Чернила и рисунки",
+      "rumours": "Слухи",
+      "together": "Игра вместе",
+      "install": "Установка",
+      "docs": "Документация",
+      "compat": "Совместимость",
+      "license": "Лицензия",
+      "credits": "Авторы",
+      "minimap": "Миникарта",
+      "scraps": "Обрывки карты",
+      "settings": "Настройки",
+      "translations": "Переводы",
+      "roadmap": "Планы"
+    }
+  },
+  "title": {
+    "en": [
+      "Wanderer's Journal",
+      "Everything you saw on the road, in one book."
+    ],
+    "ru": [
+      "Дневник странника",
+      "Всё, что ты видел в пути, в одной книге."
+    ]
+  }
+}

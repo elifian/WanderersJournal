@@ -1,0 +1,5 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/skull.png",
+  "name": "marker.wanderers_journal.type.skull",
+  "order": 5
+}

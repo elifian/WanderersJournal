@@ -1,0 +1,8 @@
+{
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/overworld/arrows.png"
+  ]
+}

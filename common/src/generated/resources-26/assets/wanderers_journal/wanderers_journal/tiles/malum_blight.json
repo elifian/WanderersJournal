@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/malum_blight/malum_blight.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/malum_blight/malum_blight2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/malum_blight/malum_blight3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/modded/malum_blight/malum_blight4.png"
+    }
+  ]
+}

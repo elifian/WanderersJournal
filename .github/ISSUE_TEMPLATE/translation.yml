@@ -1,0 +1,18 @@
+name: Translation
+description: Offer or fix a translation.
+labels: [translation]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: Language
+      description: Minecraft locale code, e.g. de_de.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Attach the files made with the Translating page of the wiki, or describe the wrong lines.
+    validations:
+      required: true

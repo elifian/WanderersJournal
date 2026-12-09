@@ -1,0 +1,8 @@
+{
+  "habitat": {
+    "biomes": [
+      "#minecraft:has_structure/woodland_mansion",
+      "#minecraft:has_structure/pillager_outpost"
+    ]
+  }
+}

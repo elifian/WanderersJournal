@@ -1,0 +1,31 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove4.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove5.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove6.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove7.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove8.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ow_grove9.png"
+    }
+  ]
+}

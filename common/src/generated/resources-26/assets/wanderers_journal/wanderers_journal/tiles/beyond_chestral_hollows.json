@@ -1,0 +1,23 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_abyss": "both",
+    "wanderers_journal:beyond_eldritch": "both",
+    "wanderers_journal:beyond_fumarole_uplands": "both",
+    "wanderers_journal:beyond_peer_lands": "both",
+    "wanderers_journal:beyond_the_paths": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/chestral_hollows/beyond_chestral_hollows.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/chestral_hollows/beyond_chestral_hollows2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/chestral_hollows/beyond_chestral_hollows3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/chestral_hollows/beyond_chestral_hollows4.png"
+    }
+  ]
+}

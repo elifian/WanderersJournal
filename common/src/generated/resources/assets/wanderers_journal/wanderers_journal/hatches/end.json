@@ -1,0 +1,8 @@
+{
+  "dimensions": [
+    "minecraft:the_end"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/end/pearls.png"
+  ]
+}

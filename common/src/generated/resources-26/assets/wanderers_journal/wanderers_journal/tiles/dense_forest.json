@@ -1,0 +1,10 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/dense_forest.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/forest/dense_forest2.png"
+    }
+  ]
+}

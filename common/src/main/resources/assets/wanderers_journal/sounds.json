@@ -1,0 +1,132 @@
+{
+  "ui.delete": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/delete2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.click": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/click1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.toggle": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/toggle1",
+        "volume": 1.0
+      },
+      {
+        "name": "wanderers_journal:ui/toggle2",
+        "volume": 1.0
+      },
+      {
+        "name": "wanderers_journal:ui/toggle3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.select": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/select1",
+        "volume": 1.0
+      },
+      {
+        "name": "wanderers_journal:ui/select2",
+        "volume": 1.0
+      },
+      {
+        "name": "wanderers_journal:ui/select3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.tab": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/tab1",
+        "volume": 1.0
+      },
+      {
+        "name": "wanderers_journal:ui/tab2",
+        "volume": 1.0
+      },
+      {
+        "name": "wanderers_journal:ui/tab3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.page": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/page1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.save": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/save2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.cancel": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/cancel2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.write": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/delete2",
+        "volume": 0.3
+      }
+    ]
+  },
+  "journal.open": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:journal/open2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.place": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:ui/save2",
+        "volume": 1.0,
+        "pitch": 1.2
+      }
+    ]
+  },
+  "journal.close": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:journal/open2",
+        "volume": 0.8,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "journal.discover": {
+    "sounds": [
+      {
+        "name": "wanderers_journal:journal/discover",
+        "volume": 0.7
+      }
+    ]
+  }
+}

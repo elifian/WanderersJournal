@@ -1,0 +1,25 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_abyss": "both",
+    "wanderers_journal:beyond_chestral_hollows": "both",
+    "wanderers_journal:beyond_eldritch": "both",
+    "wanderers_journal:beyond_fumarole_uplands": "both",
+    "wanderers_journal:beyond_lustrous_echoes": "both",
+    "wanderers_journal:beyond_peer_lands": "both",
+    "wanderers_journal:beyond_the_paths": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/attracta_expanse/beyond_attracta_expanse.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/attracta_expanse/beyond_attracta_expanse2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/attracta_expanse/beyond_attracta_expanse3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/attracta_expanse/beyond_attracta_expanse4.png"
+    }
+  ]
+}

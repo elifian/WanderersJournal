@@ -1,0 +1,8 @@
+{
+  "dimensions": [
+    "minecraft:the_nether"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/nether/embers.png"
+  ]
+}

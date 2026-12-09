@@ -1,0 +1,5 @@
+{
+  "icon": "wanderers_journal:textures/gui/markers/cross.png",
+  "name": "marker.wanderers_journal.type.cross",
+  "order": 6
+}

@@ -1,0 +1,27 @@
+{
+  "stitch": {
+    "wanderers_journal:swamp_hills": "both",
+    "wanderers_journal:swamp_water": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/swamp/swamp.png",
+      "weight": 3
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/swamp/swamp2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/swamp/swamp3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/swamp/swamp4.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/swamp/swamp5.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/swamp/swamp6.png"
+    }
+  ]
+}

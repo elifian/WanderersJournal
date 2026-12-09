@@ -1,0 +1,32 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:condition",
+      "component": "wanderers_journal:compass",
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "wanderers_journal:item/journal"
+      },
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "wanderers_journal:item/journal_compass"
+      },
+      "property": "minecraft:has_component"
+    },
+    "on_true": {
+      "type": "minecraft:condition",
+      "component": "wanderers_journal:compass",
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "wanderers_journal:item/journal_open"
+      },
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "wanderers_journal:item/journal_open_compass"
+      },
+      "property": "minecraft:has_component"
+    },
+    "property": "wanderers_journal:open"
+  }
+}

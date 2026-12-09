@@ -1,0 +1,8 @@
+{
+  "chapters": [
+    "wanderers_journal:plants"
+  ],
+  "textures": [
+    "wanderers_journal:textures/gui/journal/hatch/plants/flowers.png"
+  ]
+}

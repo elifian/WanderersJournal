@@ -1,0 +1,27 @@
+{
+  "stitch": {
+    "wanderers_journal:lava_shore": "both",
+    "wanderers_journal:nether_bridge": "both",
+    "wanderers_journal:nether_bridge_end_x": "both",
+    "wanderers_journal:nether_bridge_end_z": "both",
+    "wanderers_journal:nether_bridge_gate": "both",
+    "wanderers_journal:nether_bridge_x": "both",
+    "wanderers_journal:nether_bridge_z": "both",
+    "wanderers_journal:nether_fort_stairs": "both",
+    "wanderers_journal:nether_hall": "both",
+    "wanderers_journal:nether_throne": "both",
+    "wanderers_journal:nether_tower": "both",
+    "wanderers_journal:nether_wall": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/lava/nether_lava.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/lava/nether_lava2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/nether/lava/nether_lava3.png"
+    }
+  ]
+}

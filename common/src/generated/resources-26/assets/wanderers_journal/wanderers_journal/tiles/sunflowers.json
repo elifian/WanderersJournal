@@ -1,0 +1,19 @@
+{
+  "stitch": {
+    "wanderers_journal:plains": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/sunflowers.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/sunflowers2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/grass4.png"
+    }
+  ]
+}

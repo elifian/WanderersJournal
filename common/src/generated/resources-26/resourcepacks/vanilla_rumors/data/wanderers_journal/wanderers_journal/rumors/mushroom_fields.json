@@ -1,0 +1,19 @@
+{
+  "expires": 20,
+  "label": "rumor.wanderers_journal.mushroom_fields",
+  "max_distance": 10240,
+  "min_distance": 512,
+  "radius": 384,
+  "source": "rumor.wanderers_journal.mushroom_fields.source",
+  "target": {
+    "type": "biome",
+    "id": "minecraft:mushroom_fields"
+  },
+  "triggers": [
+    {
+      "type": "villager_trade",
+      "chance": 0.1,
+      "entity": "minecraft:wandering_trader"
+    }
+  ]
+}

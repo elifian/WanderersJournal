@@ -1,0 +1,17 @@
+apply plugin: 'net.neoforged.moddev'
+
+neoForge {
+    neoFormVersion = project.neoform_version
+    if (project.hasProperty('parchment_mappings_version')) {
+        parchment {
+            minecraftVersion = project.parchment_minecraft_version
+            mappingsVersion = project.parchment_mappings_version
+        }
+    }
+}
+
+dependencies {
+    compileOnly "org.spongepowered:mixin:${project.mixin_version}"
+    compileOnly "org.ow2.asm:asm-tree:9.7"
+    compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:${project.mixinextras_version}"))
+}

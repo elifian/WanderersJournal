@@ -1,0 +1,68 @@
+plugins {
+    id 'base'
+    id 'net.neoforged.moddev' apply false
+    id 'net.fabricmc.fabric-loom' apply false
+    id 'net.fabricmc.fabric-loom-remap' apply false
+}
+
+configure(nexa.nodes) {
+    apply plugin: 'java'
+
+    group = project.maven_group
+    version = project.mod_version
+
+    base {
+        archivesName = "${project.archives_name}-${nexaNode.loader}-${project.minecraft_version}"
+    }
+
+    repositories {
+        maven { url = 'https://maven.neoforged.net/releases' }
+        maven { url = 'https://maven.fabricmc.net/' }
+        maven { url = 'https://maven.parchmentmc.org' }
+        maven {
+            url = 'https://repo.spongepowered.org/repository/maven-public/'
+            content {
+                includeGroup 'org.spongepowered'
+            }
+        }
+        maven {
+            url = 'https://maven.terraformersmc.com/releases/'
+            content {
+                includeGroup 'com.terraformersmc'
+            }
+        }
+        mavenCentral()
+    }
+
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(project.java_version as int)
+        }
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.release = project.java_version as int
+        options.encoding = 'UTF-8'
+        options.compilerArgs += ['-parameters']
+    }
+
+    if (project.hasProperty('compat_jars')) {
+        dependencies {
+            for (String jar : project.compat_jars.split(',')) {
+                compileOnly files(rootProject.file("libs/${jar}"))
+            }
+        }
+    }
+}
+
+// Item definitions, recipe and block state formats differ between versions, so each format era keeps its own generated set (generated_resources in versions/<mc>.properties).
+ext.generatedResources = { Project node -> file("common/src/generated/${node.generated_resources}") }
+
+configure(nexa.loaderNodes) {
+    ext.shippedLibs = rootProject.layout.buildDirectory.dir("libs/${nexaNode.loader}")
+    tasks.named('processResources') {
+        from(rootProject.generatedResources(project)) {
+            exclude '.cache'
+        }
+    }
+}

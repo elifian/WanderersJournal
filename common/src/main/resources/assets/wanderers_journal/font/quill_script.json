@@ -1,0 +1,65 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        " ": 3,
+        " ": 3
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "wanderers_journal:font/quill_script_latin.png",
+      "height": 14,
+      "ascent": 10,
+      "chars": [
+        "!\"#$%&'()*+,-./0",
+        "123456789:;<=>?@",
+        "ABCDEFGHIJKLMNOP",
+        "QRSTUVWXYZ[\\]^_`",
+        "abcdefghijklmnop",
+        "qrstuvwxyz{|}~\u0000\u0000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "wanderers_journal:font/quill_script_cyrillic.png",
+      "height": 14,
+      "ascent": 10,
+      "chars": [
+        "АБВГДЕЖЗИЙКЛМНОП",
+        "РСТУФХЦЧШЩЪЫЬЭЮЯ",
+        "абвгдежзийклмноп",
+        "рстуфхцчшщъыьэюя",
+        "Ёё№ЂЃЄЅІЇЈЉЊЋЌЎЏ",
+        "ђѓєѕіїјљњћќўџҐґ\u0000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "wanderers_journal:font/quill_script_latin_ext.png",
+      "height": 15,
+      "ascent": 11,
+      "chars": [
+        "«»ÀÁÂÃÄÅÆÇÈÉÊËÌÍ",
+        "ÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞ",
+        "ßàáâãäåæçèéêëìíî",
+        "ïðñòóôõöøùúûüýþÿ",
+        "ĀāĂăĄąĆćĈĉĊċČčĎď",
+        "ĐđĒēĔĕĖėĘęĚěĜĝĞğ",
+        "ĠġĢģĤĥĦħĨĩĪīĬĭĮį",
+        "İıĳĴĵĶķĸĹĺĻļĽľĿŀ",
+        "ŁłŃńŅņŇňŉŌōŎŏŐőŒ",
+        "œŔŕŖŗŘřŚśŜŝŞşŠšŢ",
+        "ţŤťŦŧŨũŪūŬŭŮůŰűŲ",
+        "ųŴŵŶŷŸŹźŻżŽžȘșẀẁ",
+        "ẂẃẄẅỲỳ¡¿‘’‚“”„…€",
+        "°·\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      ]
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:default"
+    }
+  ]
+}

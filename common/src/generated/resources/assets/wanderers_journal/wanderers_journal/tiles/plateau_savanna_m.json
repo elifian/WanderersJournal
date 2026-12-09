@@ -1,0 +1,36 @@
+{
+  "stitch": {
+    "wanderers_journal:plateau_mesa": "both",
+    "wanderers_journal:plateau_mesa_trees": "both",
+    "wanderers_journal:plateau_savanna": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_grass.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_grass2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_grass3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_savanna2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/plateau_savanna3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/mountains/cliffs_clouds.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna_cliffs_clouds.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna_cliffs_clouds2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/plains/savanna_cliffs_clouds3.png"
+    }
+  ]
+}

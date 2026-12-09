@@ -1,0 +1,20 @@
+{
+  "stitch": {
+    "wanderers_journal:astral_abyss": "both",
+    "wanderers_journal:beyond_eldritch": "both"
+  },
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/fumarole_uplands/beyond_fumarole_uplands.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/fumarole_uplands/beyond_fumarole_uplands2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/fumarole_uplands/beyond_fumarole_uplands3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/beyond/fumarole_uplands/beyond_fumarole_uplands4.png"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "flows_into": [
+    "wanderers_journal:ice"
+  ],
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ice_spikes.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/overworld/snow/ice_spikes2.png"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "textures": [
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/abyss/astral_abyss.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/abyss/astral_abyss2.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/abyss/astral_abyss3.png"
+    },
+    {
+      "texture": "wanderers_journal:textures/tiles/astral/abyss/astral_abyss4.png"
+    }
+  ]
+}
