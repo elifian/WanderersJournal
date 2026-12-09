@@ -33,8 +33,12 @@
     }
   },
   "lang": {
-    "path": "common/src/main/resources/assets/wanderers_journal/lang/{locale}.json",
-    "packPath": "assets/wanderers_journal/lang/{locale}.json",
+    "files": [
+      {
+        "path": "common/src/main/resources/assets/wanderers_journal/lang/{locale}.json",
+        "packPath": "assets/wanderers_journal/lang/{locale}.json"
+      }
+    ],
     "fonts": [
       "quill_pixel",
       "quill_script"
