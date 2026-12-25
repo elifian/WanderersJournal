@@ -41,6 +41,7 @@ import net.minecraft.locale.Language;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
+import net.minecraft.util.ExtraCodecs;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.Level;
@@ -525,7 +526,9 @@ public final class MapSearch {
         }
 
         private static Set<ResourceLocation> structures(StructureRule rule) {
-            Set<ResourceLocation> structures = new LinkedHashSet<>(rule.structures());
+            Set<ResourceLocation> structures = new LinkedHashSet<>();
+            // A tag such as #minecraft:village yields the same id as the first folder of vanilla template ids, so both share one search name.
+            for (ExtraCodecs.TagOrElementLocation listed : rule.structures()) structures.add(listed.id());
             for (ResourceLocation piece : rule.pieces()) {
                 int slash = piece.getPath().indexOf('/');
                 if (slash > 0) {

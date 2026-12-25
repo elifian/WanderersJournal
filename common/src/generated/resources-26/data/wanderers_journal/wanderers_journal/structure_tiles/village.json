@@ -495,5 +495,177 @@
     ],
     "priority": 130,
     "tile": "wanderers_journal:well"
+  },
+  {
+    "piece_words": [
+      "well",
+      "fountain",
+      "meeting",
+      "center",
+      "centers",
+      "centre",
+      "plaza",
+      "market"
+    ],
+    "priority": 60,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:well"
+  },
+  {
+    "piece_words": [
+      "church",
+      "temple",
+      "chapel",
+      "cathedral",
+      "shrine",
+      "sanctuary"
+    ],
+    "priority": 55,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:church"
+  },
+  {
+    "piece_words": [
+      "smith",
+      "smithy",
+      "blacksmith",
+      "armorer",
+      "armourer",
+      "weaponsmith",
+      "toolsmith",
+      "forge"
+    ],
+    "priority": 55,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:smithy"
+  },
+  {
+    "piece_words": [
+      "butcher",
+      "butchers"
+    ],
+    "priority": 55,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:butchers_shop"
+  },
+  {
+    "piece_words": [
+      "library",
+      "librarian",
+      "cartographer",
+      "fletcher",
+      "fisher",
+      "fisherman",
+      "mason",
+      "masons",
+      "shepherd",
+      "tannery",
+      "leatherworker",
+      "cleric",
+      "stable"
+    ],
+    "priority": 55,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:library"
+  },
+  {
+    "piece_words": [
+      "farm",
+      "farms",
+      "field",
+      "fields",
+      "crops",
+      "pen",
+      "animal",
+      "animals",
+      "coop",
+      "barn",
+      "orchard",
+      "vineyard"
+    ],
+    "priority": 50,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:farmland_small"
+  },
+  {
+    "piece_words": [
+      "lamp",
+      "lamppost",
+      "torch",
+      "lantern"
+    ],
+    "priority": 40,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:village_torch"
+  },
+  {
+    "piece_words": [
+      "hut",
+      "tent",
+      "igloo"
+    ],
+    "priority": 35,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:hut"
+  },
+  {
+    "piece_words": [
+      "house",
+      "houses",
+      "home",
+      "homes",
+      "cottage",
+      "worker",
+      "jobsite",
+      "professions",
+      "inn",
+      "tavern",
+      "shop",
+      "bakery"
+    ],
+    "priority": 30,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile": "wanderers_journal:house_small"
+  },
+  {
+    "piece_words": [
+      "road",
+      "roads",
+      "street",
+      "streets",
+      "path",
+      "paths",
+      "avenue",
+      "alley",
+      "crossroad",
+      "crossroads",
+      "straight",
+      "corner",
+      "turn"
+    ],
+    "priority": 20,
+    "structures": [
+      "#minecraft:village"
+    ],
+    "tile_x": "wanderers_journal:village_path_x",
+    "tile_z": "wanderers_journal:village_path_z"
   }
 ]

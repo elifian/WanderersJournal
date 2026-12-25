@@ -34,6 +34,7 @@ public final class MapRules {
     private final List<TileTrigger> triggers;
     private final List<StructureRule> structures;
     private final Map<ResourceLocation, List<StructureRule>> structuresByPiece = new HashMap<>();
+    private final Map<String, List<StructureRule>> structuresByPieceWord = new HashMap<>();
     private final List<StructureRule> structuresWithoutPieces = new ArrayList<>();
     private final Map<ResourceKey<Biome>, Resolved> resolved = new HashMap<>();
 
@@ -42,9 +43,12 @@ public final class MapRules {
         this.triggers = triggers.stream().sorted(Comparator.comparingInt(TileTrigger::priority).reversed()).toList();
         this.structures = structures;
         for (StructureRule rule : structures) {
-            if (rule.pieces().isEmpty()) structuresWithoutPieces.add(rule);
+            if (rule.pieces().isEmpty() && rule.pieceWords().isEmpty()) structuresWithoutPieces.add(rule);
             for (ResourceLocation piece : rule.pieces()) {
                 structuresByPiece.computeIfAbsent(piece, key -> new ArrayList<>()).add(rule);
+            }
+            for (String word : rule.pieceWords()) {
+                structuresByPieceWord.computeIfAbsent(word, key -> new ArrayList<>()).add(rule);
             }
         }
     }
@@ -75,6 +79,10 @@ public final class MapRules {
     public List<StructureRule> structuresForPiece(@Nullable ResourceLocation piece) {
         List<StructureRule> rules = piece == null ? null : structuresByPiece.get(piece);
         return rules == null ? List.of() : rules;
+    }
+
+    public List<StructureRule> structuresForPieceWord(String word) {
+        return structuresByPieceWord.getOrDefault(word, List.of());
     }
 
     public List<StructureRule> structuresWithoutPieces() {

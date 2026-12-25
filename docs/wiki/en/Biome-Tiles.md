@@ -91,13 +91,14 @@ Files in `data/<ns>/wanderers_journal/structure_tiles/*.json` draw structure pie
 | Field | Type | Default | Meaning |
 | --- | --- | --- | --- |
 | `pieces` | list of ids | `[]` | Structure piece types, or jigsaw template ids such as `minecraft:village/plains/streets/corner_01` |
-| `structures` | list of ids | `[]` (any) | Structures the piece must belong to |
+| `piece_words` | list of strings | `[]` | Words of a jigsaw template's file name and its folder, split at `/`, `_` and `-`: `["church", "temple"]` matches `mymod:village/houses/old_temple_2` |
+| `structures` | list of ids or `#tags` | `[]` (any) | Structures the piece must belong to |
 | `tile` | tile id | | Tile of the piece |
 | `tile_x`, `tile_z` | tile ids | | Tiles for pieces running along X or Z; both or neither |
 | `span` | boolean | `false` | A piece longer than 16 blocks covers every chunk along its centre line; otherwise only the chunk at its centre |
 | `priority` | integer | 0 | The highest matching rule wins |
 
-A rule needs `pieces` or `structures`, and `tile` or both `tile_x` and `tile_z`. The shipped village and fortress rules use priorities 80 to 160.
+A rule needs `pieces`, `piece_words` or `structures`, and `tile` or both `tile_x` and `tile_z`. The shipped village and fortress rules use priorities 80 to 160. Villages of other mods that add their structures to `#minecraft:village` (Luki's Grand Capitals, ChoiceTheorem's Overhauled Village, Towns and Towers) get tiles from shipped `piece_words` rules with priorities 20 to 60, so an exact `pieces` rule above 60 overrides them.
 
 ![A Nether fortress bridge crossing over lava](../images/tiles/biome_structures.png)
 

@@ -13,6 +13,7 @@ import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
+import net.minecraft.util.ExtraCodecs;
 
 public final class ShippedMapRules {
 
@@ -245,7 +246,23 @@ public final class ShippedMapRules {
         addVillageStreetsAndFarms(rules);
         addVillageHomes(rules);
         addVillageLandmarks(rules);
+        addTaggedVillagePieces(rules);
         return rules;
+    }
+
+    // Village mods (Grand Capitals, CTOV, Towns and Towers) add their structures to #minecraft:village under their own template names,
+    // so their pieces match by words of the template's file name and folder. These stay below the vanilla piece rules (80-130).
+    private static void addTaggedVillagePieces(List<StructureRule> rules) {
+        rules.add(new Structure(60).village().words("well", "fountain", "meeting", "center", "centers", "centre", "plaza", "market").tile("well"));
+        rules.add(new Structure(55).village().words("church", "temple", "chapel", "cathedral", "shrine", "sanctuary").tile("church"));
+        rules.add(new Structure(55).village().words("smith", "smithy", "blacksmith", "armorer", "armourer", "weaponsmith", "toolsmith", "forge").tile("smithy"));
+        rules.add(new Structure(55).village().words("butcher", "butchers").tile("butchers_shop"));
+        rules.add(new Structure(55).village().words("library", "librarian", "cartographer", "fletcher", "fisher", "fisherman", "mason", "masons", "shepherd", "tannery", "leatherworker", "cleric", "stable").tile("library"));
+        rules.add(new Structure(50).village().words("farm", "farms", "field", "fields", "crops", "pen", "animal", "animals", "coop", "barn", "orchard", "vineyard").tile("farmland_small"));
+        rules.add(new Structure(40).village().words("lamp", "lamppost", "torch", "lantern").tile("village_torch"));
+        rules.add(new Structure(35).village().words("hut", "tent", "igloo").tile("hut"));
+        rules.add(new Structure(30).village().words("house", "houses", "home", "homes", "cottage", "worker", "jobsite", "professions", "inn", "tavern", "shop", "bakery").tile("house_small"));
+        rules.add(new Structure(20).village().words("road", "roads", "street", "streets", "path", "paths", "avenue", "alley", "crossroad", "crossroads", "straight", "corner", "turn").tiles("village_path_x", "village_path_z"));
     }
 
     private static void addVillageStreetsAndFarms(List<StructureRule> rules) {
@@ -399,6 +416,8 @@ public final class ShippedMapRules {
 
         private final int priority;
         private final List<ResourceLocation> pieces = new ArrayList<>();
+        private final List<String> words = new ArrayList<>();
+        private final List<ExtraCodecs.TagOrElementLocation> structures = new ArrayList<>();
 
         private Structure(int priority) {
             this.priority = priority;
@@ -409,16 +428,26 @@ public final class ShippedMapRules {
             return this;
         }
 
+        private Structure words(String... pieceWords) {
+            words.addAll(Arrays.asList(pieceWords));
+            return this;
+        }
+
+        private Structure village() {
+            structures.add(new ExtraCodecs.TagOrElementLocation(ResourceLocation.withDefaultNamespace("village"), true));
+            return this;
+        }
+
         private StructureRule tile(String tile) {
-            return new StructureRule(List.copyOf(pieces), List.of(), Optional.of(WanderersJournal.id(tile)), Optional.empty(), Optional.empty(), false, priority);
+            return new StructureRule(List.copyOf(pieces), List.copyOf(words), List.copyOf(structures), Optional.of(WanderersJournal.id(tile)), Optional.empty(), Optional.empty(), false, priority);
         }
 
         private StructureRule tiles(String tileX, String tileZ) {
-            return new StructureRule(List.copyOf(pieces), List.of(), Optional.empty(), Optional.of(WanderersJournal.id(tileX)), Optional.of(WanderersJournal.id(tileZ)), false, priority);
+            return new StructureRule(List.copyOf(pieces), List.copyOf(words), List.copyOf(structures), Optional.empty(), Optional.of(WanderersJournal.id(tileX)), Optional.of(WanderersJournal.id(tileZ)), false, priority);
         }
 
         private StructureRule span(String tileX, String tileZ) {
-            return new StructureRule(List.copyOf(pieces), List.of(), Optional.empty(), Optional.of(WanderersJournal.id(tileX)), Optional.of(WanderersJournal.id(tileZ)), true, priority);
+            return new StructureRule(List.copyOf(pieces), List.copyOf(words), List.copyOf(structures), Optional.empty(), Optional.of(WanderersJournal.id(tileX)), Optional.of(WanderersJournal.id(tileZ)), true, priority);
         }
     }
 }

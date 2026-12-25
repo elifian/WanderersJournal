@@ -8,6 +8,7 @@ import java.util.Optional;
 import java.util.WeakHashMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.SectionPos;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -31,7 +32,7 @@ import org.jetbrains.annotations.Nullable;
 
 final class StructureTiles {
 
-    private static final Map<StructurePoolElement, Optional<ResourceLocation>> TEMPLATES = new WeakHashMap<>();
+    private static final Map<StructurePoolElement, Optional<Template>> TEMPLATES = new WeakHashMap<>();
 
     private ResourceLocation tile;
     private int priority = Integer.MIN_VALUE;
@@ -52,24 +53,27 @@ final class StructureTiles {
 //#if MC < 26.4
             if (!start.isValid()) continue;
 //#endif
-            ResourceLocation structureId = registry.getKey(start.getStructure());
-            if (structureId == null) continue;
+            Holder<Structure> structure = registry.wrapAsHolder(start.getStructure());
             for (StructurePiece piece : start.getPieces()) {
                 if (!piece.getBoundingBox().intersects(chunkPos.getMinBlockX(), chunkPos.getMinBlockZ(), chunkPos.getMaxBlockX(), chunkPos.getMaxBlockZ())) {
                     continue;
                 }
-                best.consider(rules.structuresForPiece(BuiltInRegistries.STRUCTURE_PIECE.getKey(piece.getType())), structureId, piece, chunkPos);
-                best.consider(rules.structuresForPiece(template(level, piece)), structureId, piece, chunkPos);
-                best.consider(rules.structuresWithoutPieces(), structureId, piece, chunkPos);
+                best.consider(rules.structuresForPiece(BuiltInRegistries.STRUCTURE_PIECE.getKey(piece.getType())), structure, piece, chunkPos);
+                Template template = template(level, piece);
+                if (template != null) {
+                    best.consider(rules.structuresForPiece(template.id()), structure, piece, chunkPos);
+                    for (String word : template.words()) best.consider(rules.structuresForPieceWord(word), structure, piece, chunkPos);
+                }
+                best.consider(rules.structuresWithoutPieces(), structure, piece, chunkPos);
             }
         }
         return best.tile;
     }
 
-    private void consider(List<StructureRule> rules, ResourceLocation structureId, StructurePiece piece, ChunkPos chunkPos) {
+    private void consider(List<StructureRule> rules, Holder<Structure> structure, StructurePiece piece, ChunkPos chunkPos) {
         for (StructureRule rule : rules) {
             if (rule.priority() <= priority && tile != null) continue;
-            if (!rule.matchesStructure(structureId)) continue;
+            if (!rule.matchesStructure(structure)) continue;
             boolean xAxis = alongX(piece);
             if (!covers(piece.getBoundingBox(), chunkPos, rule.span(), xAxis)) continue;
             tile = rule.tile(xAxis);
@@ -109,9 +113,9 @@ final class StructureTiles {
         return piece.getBoundingBox().getXSpan() >= piece.getBoundingBox().getZSpan();
     }
 
-    private static @Nullable ResourceLocation template(ServerLevel level, StructurePiece piece) {
+    private static @Nullable Template template(ServerLevel level, StructurePiece piece) {
         if (!(piece instanceof PoolElementStructurePiece pool)) return null;
-        return TEMPLATES.computeIfAbsent(pool.getElement(), element -> encodedTemplate(level, element)).orElse(null);
+        return TEMPLATES.computeIfAbsent(pool.getElement(), element -> encodedTemplate(level, element).map(Template::new)).orElse(null);
     }
 
     private static Optional<ResourceLocation> encodedTemplate(ServerLevel level, StructurePoolElement element) {
@@ -128,5 +132,19 @@ final class StructureTiles {
 //#else
         return Optional.ofNullable(ResourceLocation.tryParse(compound.getString("location")));
 //#endif
+    }
+
+    private record Template(ResourceLocation id, List<String> words) {
+
+        private Template(ResourceLocation id) {
+            this(id, words(id.getPath()));
+        }
+
+        // Only the file name and its folder: folders above name the village kind ("snowy_igloo", "sunflower_plains_farm"), not the piece.
+        private static List<String> words(String path) {
+            int file = path.lastIndexOf('/');
+            int folder = path.lastIndexOf('/', file - 1);
+            return List.of(path.substring(folder + 1).split("[/_-]"));
+        }
     }
 }
